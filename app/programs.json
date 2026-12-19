@@ -1,884 +1,1141 @@
 {
-    "programs": [
-        {
-            "id": "solsticefi",
-            "name": "Solstice",
-            "logo": "https://pbs.twimg.com/profile_images/2070142847945154560/itaTgGE4_400x400.jpg",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "website": "https://solstice.finance/",
-                "twitter": "https://twitter.com/solsticefi",
-                "discord": "https://discord.gg/TSmeMaYty2"
-            },
-            "details": {
-                "description": "Solstice is a Solana-native DeFi protocol offering $USX stablecoin and YieldVault with delta-neutral strategies for sustainable, high-yield returns on stable assets.",
-                "announcement_url": "https://x.com/solsticefi/status/2019440979044934065",
-                "apply_url": "https://solsticeambassador.finance/"
-            }
-        },
-        {
-            "id": "bitrobotnetwork",
-            "name": "BitRobot Network",
-            "logo": "https://pbs.twimg.com/profile_images/1944823840762138624/OIse8VTq.png",
-            "status": "active",
-            "category": "AI",
-            "socials": {
-                "website": "https://bitrobot.ai/",
-                "twitter": "https://twitter.com/BitRobotNetwork",
-                "discord": "https://discord.com/invite/35q4HrekGt"
-            },
-            "details": {
-                "description": "BitRobot Network is an open robotics network accelerating embodied AI breakthroughs by combining people, robots, and computing power for decentralized robot training and validation.",
-                "announcement_url": "https://x.com/BitRobotNetwork/status/2019810487735918751",
-                "apply_url": "https://app.youform.com/forms/omzetnvh"
-            }
-        },
-        {
-            "id": "evervaluecoin",
-            "name": "EverValue Coin",
-            "logo": "https://pbs.twimg.com/profile_images/1810756431496323072/v1M1iaIA.jpg",
-            "status": "active",
-            "category": "RWA",
-            "socials": {
-                "website": "https://evervaluecoin.com/",
-                "twitter": "https://twitter.com/EverValueCoin",
-                "discord": null
-            },
-            "details": {
-                "description": "EverValue Coin (EVA) is a token backed by Bitcoin mining infrastructure, with daily increasing backing and real-world utility through transparent operations and global expansion.",
-                "announcement_url": "https://x.com/EverValueCoin/status/2019149892493660180",
-                "apply_url": "https://forms.gle/4AoABgbCiatLLiKEA"
-            }
-        },
-        {
-            "id": "predictbase",
-            "name": "PredictBase",
-            "logo": "https://pbs.twimg.com/profile_images/1996763276529848320/kB3OaQo5.jpg",
-            "status": "active",
-            "category": "Prediction Market",
-            "socials": {
-                "website": "https://predictbase.app/",
-                "twitter": "https://twitter.com/PredictBase",
-                "discord": "https://discord.com/invite/QDp7zqesgt"
-            },
-            "details": {
-                "description": "PredictBase is a decentralized prediction market platform on Base, featuring AI agents like @predibot_and $PREDI token for betting on real-world events with community-driven outcomes.",
-                "announcement_url": "https://x.com/PredictBase/status/2019175719142887481",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe-MTzv-g7ck8W5n9Sq7Ac-q35VjDwHIMOo8UHoXngI8K39cA/viewform?usp=send_form"
-            }
-        },
-        {
-            "id": "byzanlink",
-            "name": "Byzanlink",
-            "logo": "https://pbs.twimg.com/profile_images/1932454211733602304/UEUOIGxn.jpg",
-            "status": "active",
-            "category": "RWA",
-            "socials": {
-                "website": "https://byzanlink.com/",
-                "twitter": "https://twitter.com/byzanlink",
-                "discord": "https://discord.com/invite/byzanlink"
-            },
-            "details": {
-                "description": "Byzanlink is an RWA tokenization platform bridging DeFi and TradFi, backed by Outlier Ventures and NTDPSA, enabling secure, programmable real-world asset yield and on-chain capital markets.",
-                "announcement_url": "https://x.com/byzanlink/status/2018339576314781739",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScUaK6mnJQpJhVnchDU350At-dVJuNTXyOca_6PwYI2xClxzw/viewform"
-            }
-        },
-        {
-            "id": "doublezero",
-            "name": "DoubleZero",
-            "logo": "https://pbs.twimg.com/profile_images/1895599744740687872/0by1kVMF.png",
-            "status": "active",
-            "category": "Infrastructure",
-            "socials": {
-                "website": "https://doublezero.xyz/",
-                "twitter": "https://twitter.com/doublezero",
-                "discord": "https://discord.com/invite/doublezerotech"
-            },
-            "details": {
-                "description": "DoubleZero is building a dedicated internet layer optimized for blockchains, crypto, AI, and real-time applications with high performance and low latency; raised significant funding for scalable on-chain infrastructure.",
-                "announcement_url": "https://twitter.com/doublezero/status/2015809190032224386",
-                "apply_url": "https://airtable.com/appOmC1gJIOnsQMZj/pagzCBxHPv4c3VBHN/form"
-            }
-        },
-        {
-            "id": "gohome_token",
-            "name": "GoHome",
-            "logo": "https://pbs.twimg.com/profile_images/2133523850369318912/ENKF9SSg_400x400.jpg",
-            "status": "active",
-            "category": "Meme",
-            "socials": {
-                "website": "https://gohome.org/",
-                "twitter": "https://twitter.com/GoHome_Token",
-                "discord": "https://discord.com/invite/y5MQ5SQV9m"
-            },
-            "details": {
-                "description": "GoHome is a community-driven meme token on Solana emphasizing fun, long-term cult narratives, zero toxicity, and rewards through staking, trading, memes, contests, and NFT drops.",
-                "announcement_url": "https://x.com/GoHome_Token/status/2003027120465858573",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSf-xiaN3JJqFX9MWSQz74l7wh7moNOBhN7NTUh_4x5P2xFrOg/viewform?usp=header"
-            }
-        },
-        {
-            "id": "gbm_auction",
-            "name": "GBM Auctions",
-            "logo": "https://pbs.twimg.com/profile_images/1930239358818279424/oCVvRIa-.jpg",
-            "status": "active",
-            "category": "NFT",
-            "socials": {
-                "website": "https://web3.gbm.auction/",
-                "twitter": "https://twitter.com/GBMauction",
-                "discord": "https://discord.com/invite/gbmauction"
-            },
-            "details": {
-                "description": "GBM is a win-win auction system where outbid bidders earn rewards; processed $200M+ in volume with $6M+ earned by participants, focused on fair NFT and asset auctions.",
-                "announcement_url": "https://twitter.com/GBMauction/status/2016420504866013343",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScfSkVy9AquT0BrLT1Cbv2WRAomx_oSyzd4cK2etxK1UMY7Aw/viewform?usp=header"
-            }
-        },
-        {
-            "id": "concordium",
-            "name": "Concordium",
-            "logo": "https://pbs.twimg.com/profile_images/1978442388143054848/o-meSVuS.png",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://concordium.com/",
-                "twitter": "https://x.com/Concordium",
-                "discord": "https://discord.com/invite/GpKGE2hCFx"
-            },
-            "details": {
-                "description": "Concordium is a privacy-focused Layer-1 blockchain for trust, identity, compliance, and real-world adoption; expanding global communities with ambassadors, regional mods, and builders.",
-                "announcement_url": "https://x.com/ConcordiumHub/status/2014275861462016071",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSekzULpc11zs9EWRGfhRK0hzKmyclTJIQ4F7lTfD4o9lO3AcQ/viewform"
-            }
-        },
-        {
-            "id": "venusprotocol",
-            "name": "Venus Protocol",
-            "logo": "https://pbs.twimg.com/profile_images/1942208446868185088/YbdsNx5f_400x400.jpg",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "website": "https://venus.io/",
-                "twitter": "https://twitter.com/VenusProtocol",
-                "discord": null
-            },
-            "details": {
-                "description": "Venus Protocol is an open-source money market infrastructure on BNB Chain, enabling lending, borrowing, and DeFi innovations with flux updates and cross-chain features.",
-                "announcement_url": "https://x.com/VenusStars_io/status/2014699643746320703",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfhdvnB2FQp9sL3rSVlNkdJJVmpbRvDuC5BQRuGkHX7_PiHmw/viewform"
-            }
-        },
-        {
-            "id": "trize_io",
-            "name": "T-RIZE",
-            "logo": "https://pbs.twimg.com/profile_images/1853190625346441216/ZFydzs7N.jpg",
-            "status": "active",
-            "category": "RWA",
-            "socials": {
-                "website": "https://trize.io/",
-                "twitter": "https://twitter.com/trize_io",
-                "discord": "https://discord.com/invite/trize"
-            },
-            "details": {
-                "description": "T-RIZE is an institutional-grade RWA tokenization infrastructure platform combining machine learning with blockchain, enabling secure, compliant real-world asset tokenization; official member of Canton Network with $RIZE token listed on major exchanges like Kraken.",
-                "announcement_url": "https://twitter.com/trize_io/status/2014473148956029219",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeSay1xwtiB59FzI27hAHmvSn7K_is5X6Pyw1-xCx-1afiC5g/viewform"
-            }
-        },
-        {
-            "id": "standx_official",
-            "name": "StandX",
-            "logo": "https://pbs.twimg.com/profile_images/2005237613246959616/UHa0DROv.jpg",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "website": "https://standx.com/",
-                "twitter": "https://twitter.com/StandX_Official",
-                "discord": "https://discord.com/invite/standx"
-            },
-            "details": {
-                "description": "StandX is a perpetuals trading platform on BNB and Solana, featuring auto yield-bearing $DUSD collateral, public mainnet live with perps trading, points programs, and rewards for makers and traders.",
-                "announcement_url": "https://twitter.com/StandX_Official/status/2014637164479250810",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfpnOUHxFHd7sUXVOuPPF1Sji_A1l9kVpcly0Uzg2oshNja9w/viewform"
-            }
-        },
-        {
-            "id": "tradehotstuff",
-            "name": "Hotstuff",
-            "logo": "https://pbs.twimg.com/profile_images/1989969985134104576/wrI1okZ5.png",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "website": "https://hotstuff.trade/",
-                "twitter": "https://twitter.com/tradehotstuff",
-                "discord": "https://discord.com/invite/tradehotstuff"
-            },
-            "details": {
-                "description": "Hotstuff is a DeFi-native Layer 1 blockchain with a high-performance on-chain order book and programmable finance routing layer, connecting trading to global fiat rails for seamless, confidential DeFi.",
-                "announcement_url": "https://twitter.com/tradehotstuff/status/2013623858285129948",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSd2K33IgeCyKNOLYGl6jk0DJSk1HVeh8iDBIAk-C4c2YrU_ew/viewform?usp=send_form"
-            }
-        },
-        {
-            "id": "trebleswap",
-            "name": "Treble",
-            "logo": "https://pbs.twimg.com/profile_images/1928181408838610945/AqG5pk7x.png",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "website": "https://trebleswap.com/",
-                "twitter": "https://twitter.com/TrebleSwap",
-                "discord": null
-            },
-            "details": {
-                "description": "Treble is the first V4 DEX and DeFi Hub on Base, enabling launch, swap, farm, spend, and more with DeFAI features and native $TREB token for seamless on-chain trading and liquidity.",
-                "announcement_url": "https://twitter.com/TrebleSwap/status/2013388276170661929",
-                "apply_url": "https://treble.fillout.com/t/8xLaBSNnhKus"
-            }
-        },
-        {
-            "id": "injective",
-            "name": "Injective",
-            "logo": "https://pbs.twimg.com/profile_images/2008249187247198208/dqq6ivEi.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://injective.com/",
-                "twitter": "https://twitter.com/injective",
-                "discord": "https://discord.com/invite/injective"
-            },
-            "details": {
-                "description": "Injective is a blockchain built for finance, offering high-speed trading and advanced DeFi capabilities.",
-                "announcement_url": "https://x.com/injective/status/1932486719535829459",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSd5v9hi2pZz8lI3PEhd3_oQXs4QZm6Mq5tPPO5pGQUgHCCWTQ/viewform"
-            }
-        },
-        {
-            "id": "midnightntwrk",
-            "name": "Midnight",
-            "logo": "https://pbs.twimg.com/profile_images/1707073625214582784/MsMpvtzV.jpg",
-            "status": "active",
-            "category": "Privacy",
-            "socials": {
-                "website": "https://midnight.network/",
-                "twitter": "https://twitter.com/MidnightNtwrk",
-                "discord": "https://discord.com/invite/midnightnetwork"
-            },
-            "details": {
-                "description": "Midnight is an innovative blockchain empowering ground-breaking apps that safeguard sensitive commercial and personal data.",
-                "announcement_url": "https://x.com/MidnightNtwrk/status/2012237602133352740",
-                "apply_url": "https://mpc.midnight.network/midnight-ambassador"
-            }
-        },
-        {
-            "id": "nexo",
-            "name": "Nexo",
-            "logo": "https://pbs.twimg.com/profile_images/1851979907858939904/W6rmWAvR.jpg",
-            "status": "active",
-            "category": "Finance",
-            "socials": {
-                "website": "https://nexo.com/",
-                "twitter": "https://twitter.com/Nexo",
-                "discord": null
-            },
-            "details": {
-                "description": "Nexo is the premier digital assets wealth platform for growing, trading, borrowing, and earning on digital assets.",
-                "announcement_url": "https://nexo.com/ambassadors",
-                "apply_url": "https://nexo.com/ambassadors"
-            }
-        },
-        {
-            "id": "hedera",
-            "name": "Hedera",
-            "logo": "https://pbs.twimg.com/profile_images/1657693585234337792/0Y5Y6bnW.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://hedera.com/",
-                "twitter": "https://twitter.com/hedera",
-                "discord": "https://discord.com/invite/hederahashgraph"
-            },
-            "details": {
-                "description": "Hedera is an enterprise-grade public network built on hashgraph consensus.",
-                "announcement_url": "https://hedera.com/ambassador-program/",
-                "apply_url": "https://hedera.com/ambassador-program/"
-            }
-        },
-        {
-            "id": "alchemypay",
-            "name": "Alchemy Pay",
-            "logo": "https://pbs.twimg.com/profile_images/1875008116116557824/UOPehQMZ.jpg",
-            "status": "active",
-            "category": "Payment",
-            "socials": {
-                "website": "https://alchemypay.org/",
-                "twitter": "https://twitter.com/AlchemyPay",
-                "discord": "https://discord.com/invite/alchemypay"
-            },
-            "details": {
-                "description": "Alchemy Pay is a fiat-crypto payment gateway bridging fiat and crypto global economies.",
-                "announcement_url": "https://alchemypay.org/global-ambassador-programy",
-                "apply_url": "https://alchemypay.org/global-ambassador-program"
-            }
-        },
-        {
-            "id": "hedra_labs",
-            "name": "Hedra",
-            "logo": "https://pbs.twimg.com/profile_images/2112663692974477312/7ab3zwcO_400x400.jpg",
-            "status": "active",
-            "category": "AI",
-            "socials": {
-                "website": "https://www.hedra.com/",
-                "twitter": "https://twitter.com/hedra_labs",
-                "discord": "https://discord.com/invite/KXeUUa6cXD"
-            },
-            "details": {
-                "description": "Hedra is the most productive way to go from idea to content, leveraging generative video and image models.",
-                "announcement_url": "https://x.com/hedra_labs/status/2012264797300211999",
-                "apply_url": "https://partners.dub.co/hedra"
-            }
-        },
-        {
-            "id": "pivx",
-            "name": "PIVX",
-            "logo": "https://pbs.twimg.com/profile_images/2131414670187651072/JNKqOZ0P_400x400.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://pivx.org/",
-                "twitter": "https://twitter.com/_PIVX",
-                "discord": "https://discord.com/invite/pivx"
-            },
-            "details": {
-                "description": "PIVX is a privacy-focused cryptocurrency that believes in keeping your data secure while transacting online.",
-                "announcement_url": "https://x.com/_PIVX/status/1965038209022263804",
-                "apply_url": "https://pivx.org/ambassador-program"
-            }
-        },
-        {
-            "id": "rootstock_io",
-            "name": "Rootstock",
-            "logo": "https://pbs.twimg.com/profile_images/1980998175507828736/UpCHtR56.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://rootstock.io/",
-                "twitter": "https://twitter.com/rootstock_io",
-                "discord": "https://discord.com/invite/rootstock"
-            },
-            "details": {
-                "description": "Rootstock is Bitcoin's DeFi layer, established in 2015, enabling BTCFi.",
-                "announcement_url": "https://x.com/rootstock_io/status/2011090989633720356",
-                "apply_url": "https://rootstockers.brandchamp.io/apply"
-            }
-        },
-        {
-            "id": "get_optimum",
-            "name": "Optimum",
-            "logo": "https://pbs.twimg.com/profile_images/2041555783922675712/Y-FMRQHf_400x400.jpg",
-            "status": "active",
-            "category": "Infrastructure",
-            "socials": {
-                "website": "https://www.getoptimum.xyz/",
-                "twitter": "https://twitter.com/get_optimum",
-                "discord": "https://discord.com/invite/getoptimum"
-            },
-            "details": {
-                "description": "Optimum is a turbocharged data propagation layer for any blockchain, powered by RLNC for efficient, decentralized performance.",
-                "announcement_url": "https://x.com/get_optimum/status/2006072420428571002",
-                "apply_url": "https://tally.so/r/VLEV1E"
-            }
-        },
-        {
-            "id": "hela_network",
-            "name": "HeLa Labs",
-            "logo": "https://pbs.twimg.com/profile_images/2070406715477245952/yjpaF8BB_400x400.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://helalabs.com/",
-                "twitter": "https://twitter.com/Hela_Network",
-                "discord": "https://discord.com/invite/helalabs"
-            },
-            "details": {
-                "description": "HeLa is an AI-native Layer 1 blockchain for human-AI collaboration, combining personalized AI with native yields on one chain.",
-                "announcement_url": "https://helalabs.com/blog/hela-ambassador-program-2-0",
-                "apply_url": "https://ambassador.helalabs.com/"
-            }
-        },
-        {
-            "id": "axisrobotics",
-            "name": "Axis AI",
-            "logo": "https://pbs.twimg.com/profile_images/2084549509854740480/_Ut8jyyD_400x400.jpg",
-            "status": "active",
-            "category": "AI",
-            "socials": {
-                "website": "https://axisrobotics.ai/",
-                "twitter": "https://twitter.com/axisrobotics",
-                "discord": "https://discord.gg/raKBBYrSBe"
-            },
-            "details": {
-                "description": "Axis AI is an entropy reduction machine focused on transferring human intelligence into robotics general intelligence, built collaboratively.",
-                "announcement_url": "https://discord.com/channels/1447846489622581394/1447952593551626444/1460531744095866921",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfdCw69lykmGlI60wC-C97T3CmzN_T35AVV1R-N7ukG2I6w4A/viewform"
-            }
-        },
-        {
-            "id": "saharaai",
-            "name": "Sahara AI",
-            "logo": "https://pbs.twimg.com/profile_images/2036127147329462276/w878A4Vk_400x400.jpg",
-            "status": "active",
-            "category": "AI",
-            "socials": {
-                "website": "https://saharaai.com/",
-                "twitter": "https://twitter.com/SaharaAI",
-                "discord": "https://discord.com/invite/sahara-ai"
-            },
-            "details": {
-                "description": "Sahara AI is a full-stack, AI-native blockchain platform enabling users to build, contribute to, and monetize AI in an open ecosystem.",
-                "announcement_url": "https://saharaai.com/blog/ambassador-program",
-                "apply_url": "https://saharaai.com/community/ambassador-program"
-            }
-        },
-        {
-            "id": "shardeum",
-            "name": "Shardeum",
-            "logo": "https://pbs.twimg.com/profile_images/1808852486402211840/4B19YQz_.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://shardeum.org/",
-                "twitter": "https://twitter.com/shardeum",
-                "discord": "https://discord.gg/shardeum"
-            },
-            "details": {
-                "description": "Shardeum is a scalable Layer 1 blockchain building a homegrown onchain ecosystem, focused on accessibility and dApps for India and beyond.",
-                "announcement_url": "https://shardeum.org/blog/shardeum-ambassador-program",
-                "apply_url": "https://shardeum.org/ambassador-program"
-            }
-        },
-        {
-            "id": "interlink_itlg",
-            "name": "Interlink Network",
-            "logo": "https://pbs.twimg.com/profile_images/1950520988631719936/GIAXJMKx.jpg",
-            "status": "active",
-            "category": "DePIN",
-            "socials": {
-                "website": "https://linkvault.interlinklabs.ai/",
-                "twitter": "https://twitter.com/inter_link",
-                "discord": "https://discord.com/invite/interlink"
-            },
-            "details": {
-                "description": "Interlink Network builds a verified human network in Web3, focusing on real users, not bots, with tokens like $ITLG and $ITL.",
-                "announcement_url": "https://x.com/inter_link/status/1917418206509293943",
-                "apply_url": "https://tally.so/r/3EAk7o"
-            }
-        },
-        {
-            "id": "trylimitless",
-            "name": "Limitless",
-            "logo": "https://pbs.twimg.com/profile_images/2046574744489926656/5LUl3aBY_400x400.jpg",
-            "status": "active",
-            "category": "Prediction Market",
-            "socials": {
-                "website": "https://limitless.exchange/pro",
-                "twitter": "https://twitter.com/trylimitless",
-                "discord": "https://docs.google.com/forms/d/e/1FAIpQLSf9wwdob0QudOxTZOV_AcCIGutFLnAhtfg-NxqPr8gq3VSXqg/viewform"
-            },
-            "details": {
-                "description": "Limitless enables nonstop hourly and daily prediction markets for crypto and stock prices, allowing users to trade anytime with over $750M+ in volume.",
-                "announcement_url": "https://twitter.com/trylimitless/status/1986433950278165004",
-                "apply_url": "https://t.co/rz96tDLPvE"
-            }
-        },
-        {
-            "id": "arbitrum",
-            "name": "Arbitrum",
-            "logo": "https://pbs.twimg.com/profile_images/1952411676621295616/KUOmiy3l.jpg",
-            "status": "active",
-            "category": "L2",
-            "socials": {
-                "website": "https://arbitrum.io",
-                "twitter": "https://twitter.com/arbitrum",
-                "discord": "https://discord.com/invite/arbitrum"
-            },
-            "details": {
-                "description": "Arbitrum is an Ethereum Layer 2 scaling solution offering secure, fast, cheap, and EVM-compatible transactions for an onchain ecosystem for all.",
-                "announcement_url": "https://arbitrum.foundation/ambassador",
-                "apply_url": "https://arbitrum.foundation/ambassador"
-            }
-        },
-        {
-            "id": "quillaudits_ai",
-            "name": "QuillAudits",
-            "logo": "https://pbs.twimg.com/profile_images/2008837129741508608/xeZxuh0j.jpg",
-            "status": "active",
-            "category": "Security",
-            "socials": {
-                "website": "https://www.quillaudits.com/",
-                "twitter": "https://twitter.com/QuillAudits_AI",
-                "discord": "https://discord.gg/C6M2eQZagw"
-            },
-            "details": {
-                "description": "QuillAudits is a leading blockchain security auditor with 7+ years of experience, securing over 1M+ lines of code and 1400+ clients including StarkWare, Taiko, and ZetaChain, offering next-gen audits, KYC, and on-chain monitoring.",
-                "announcement_url": "https://www.quillaudits.com/ambassador-program",
-                "apply_url": "https://www.quillaudits.com/ambassador-program"
-            }
-        },
-        {
-            "id": "oasisprotocol",
-            "name": "Oasis Protocol",
-            "logo": "https://pbs.twimg.com/profile_images/2028440099080323072/7CnkwhYL_400x400.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://oasis.net/",
-                "twitter": "https://twitter.com/OasisProtocol",
-                "discord": "https://discord.com/invite/BQCxwhT5wS"
-            },
-            "details": {
-                "description": "Oasis Protocol is a privacy-enabled blockchain platform with confidential compute via Sapphire Paratime, empowering responsible data usage, Web3 privacy, and secure AI applications.",
-                "announcement_url": "https://oasis.net/blog/introducing-sentinels-ambassadors-program",
-                "apply_url": "https://oasisrose.garden/oasis-ambassador-program/"
-            }
-        },
-        {
-            "id": "goldfishggbr",
-            "name": "Goldfish",
-            "logo": "https://pbs.twimg.com/profile_images/2118678015173406720/m56UGvKu_400x400.jpg",
-            "status": "active",
-            "category": "GameFi",
-            "socials": {
-                "website": "https://goldfishgold.com/",
-                "twitter": "https://twitter.com/goldfishggbr",
-                "discord": null
-            },
-            "details": {
-                "description": "Goldfish is a fun, community-driven GameFi project offering engaging gameplay, rewards, and a monthly $5,000 reward pool for active ambassadors and content creators.",
-                "announcement_url": "https://ambassador.goldfishgold.com/",
-                "apply_url": "https://ambassador.goldfishgold.com/apply"
-            }
-        },
-        {
-            "id": "dzap_io",
-            "name": "DZap",
-            "logo": "https://pbs.twimg.com/profile_images/1929484623412633600/axOBrc8H_400x400.jpg",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "website": "https://dzap.io/",
-                "twitter": "https://twitter.com/dzap_io",
-                "discord": null
-            },
-            "details": {
-                "description": "DZap is a unified DeFi execution layer providing seamless access across 100+ chains and providers, with powerful tools for builders, traders, and liquidity providers.",
-                "announcement_url": "https://x.com/dzap_io/status/2031764146367451587",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdiHQ3z3PNKu28OZTTtz5HvT-IjRY0UhmM70fNRLFAahY5VGQ/viewform"
-            }
-        },
-        {
-            "id": "wheelx_fi",
-            "name": "WheelX",
-            "logo": "https://pbs.twimg.com/profile_images/1945645513077821441/vXFXoAyo_400x400.jpg",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "website": "https://wheelx.fi/",
-                "twitter": "https://twitter.com/WheelX_fi",
-                "discord": null
-            },
-            "details": {
-                "description": "WheelX is a DeFi platform offering innovative yield strategies, liquidity solutions, and on-chain trading experiences with strong community incentives.",
-                "announcement_url": "https://x.com/WheelX_fi/status/2016485648040120387",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScLNb9kFJ8F7AY7oY89DV62GPcBwpyn9-hI7MPAuqQLmNWhQw/viewform"
-            }
-        },
-        {
-            "id": "dfusionai",
-            "name": "dFusion AI",
-            "logo": "https://pbs.twimg.com/profile_images/1784806051214454784/9V8vd93X_400x400.png",
-            "status": "active",
-            "category": "AI",
-            "socials": {
-                "website": "https://www.dfusion.ai/",
-                "twitter": "https://twitter.com/dFusionAI",
-                "discord": null
-            },
-            "details": {
-                "description": "dFusion AI combines AI fact-checking with decentralized consensus through Vericore, building a truth-verified internet via semantic intelligence and community-driven data subnets.",
-                "announcement_url": "https://x.com/dFusionAI/status/2023405550294413817",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdyvwETfMsnM2BG-cIa2uxhrL76w1XOMPXbHiWTQDvcsAYcLg/viewform"
-            }
-        },
-        {
-            "id": "retium",
-            "name": "Retium",
-            "logo": "https://pbs.twimg.com/profile_images/1981948122298306560/6G0E6y6n_400x400.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://retium.org/",
-                "twitter": "https://x.com/RetiumChain",
-                "discord": "https://discord.com/invite/yrP3nCCwpg"
-            },
-            "details": {
-                "description": "Retium is a multi-dimensional Layer-1 blockchain built on mathematical principles (prime-linking architecture) for high scalability, instant finality, and parallel block processing. Focused on infrastructure for DeFi, DAOs, NFTs, RWAs, and real-world applications.",
-                "announcement_url": "https://x.com/RetiumChain/status/2060168447682908536",
-                "apply_url": "https://x.com/RetiumChain/status/2060168447682908536"
-            }
-        },
-        {
-            "id": "zbit",
-            "name": "zBit",
-            "logo": "https://pbs.twimg.com/profile_images/2010627676718125056/L9WHm2gp_400x400.jpg",
-            "status": "active",
-            "category": "Exchange",
-            "socials": {
-                "website": "https://zbit.com/",
-                "twitter": "https://x.com/zBit_Official",
-                "discord": null
-            },
-            "details": {
-                "description": "zBit is a beginner-friendly cryptocurrency trading platform offering spot and futures markets, with a focus on secure, efficient, and user-friendly digital asset trading services globally.",
-                "announcement_url": "https://x.com/zBit_Official",
-                "apply_url": "https://ajxxbwz9cn2.sg.larksuite.com/share/base/form/shrlg9NppoYObArCn2A3Fp7dlub"
-            }
-        },
-        {
-            "id": "soneium",
-            "name": "Soneium",
-            "logo": "https://pbs.twimg.com/profile_images/2121154537226645504/VmtbIiFn_400x400.jpg",
-            "status": "active",
-            "category": "L2",
-            "socials": {
-                "website": "https://soneium.org/",
-                "twitter": "https://x.com/soneium",
-                "discord": "https://discord.gg/soneium"
-            },
-            "details": {
-                "description": "Soneium is an Ethereum Layer 2 blockchain developed by Sony Block Solutions Labs, designed to inspire emotion, empower creativity, and drive mainstream Web3 adoption through entertainment, community, and developer tools.",
-                "announcement_url": "https://x.com/soneium/status/2071869345433788658",
-                "apply_url": "https://form.typeform.com/to/yXfi1CeG?typeform-source=soneium.org"
-            }
-        },
-        {
-            "id": "ploplo",
-            "name": "PloPlo",
-            "logo": "https://pbs.twimg.com/profile_images/2048760828070129666/k1ZM4030.jpg",
-            "status": "active",
-            "category": "AI, NFT",
-            "socials": {
-                "website": "https://ploplo.ai/",
-                "twitter": "https://x.com/0xploplo",
-                "discord": "https://discord.com/invite/853KBmEGP9"
-            },
-            "details": {
-                "description": "PloPlo is an AI-powered Web3 companion and virtual pet NFT project with evolving gameplay, on-chain ownership, and integration in the Ritual ecosystem, focused on imagination, exploration, and community building.",
-                "announcement_url": "https://x.com/0xploplo/status/2077019176951009414",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeakuhvVuKTDAamhpwztNzy7SXJzgHe_eT9pYLDuQEx4cJ4PA/viewform?usp=send_form"
-            }
-        },
-        {
-            "id": "crabx",
-            "name": "CrabX",
-            "logo": "https://pbs.twimg.com/profile_images/1991471609232908288/YPV6N02k.jpg",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "website": "https://crabx.com/",
-                "twitter": "https://x.com/crabex_official",
-                "discord": ""
-            },
-            "details": {
-                "description": "CrabX is a next-generation CEX powered by AI agents and prediction markets, using CDeFi to build a smarter digital asset ecosystem with focus on community growth and global expansion.",
-                "announcement_url": "https://x.com/crabex_official/status/2074811682858414479",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSf0e58MFM6N5qKOB97f2WprkJ2OCuXBmadZ2Eb0Lsn5jfMmaA/viewform"
-            }
-        },
-        {
-            "id": "allbridge",
-            "name": "Allbridge",
-            "logo": "https://pbs.twimg.com/profile_images/1667191904545505281/bbm43TM7.jpg",
-            "status": "active",
-            "category": "Infrastructure",
-            "socials": {
-                "website": "https://allbridge.io/",
-                "twitter": "https://x.com/Allbridge_io",
-                "discord": "https://discord.com/invite/TY4AHMkyv8"
-            },
-            "details": {
-                "description": "Allbridge provides simple, modern, and reliable cross-chain asset transfers. Allbridge Next focuses on enhanced cross-chain experiences with ambassador programs rewarding content creation and on-chain volume.",
-                "announcement_url": "https://x.com/Allbridge_io/status/2072296688442581164",
-                "apply_url": "https://next.allbridge.io/ambassadors"
-            }
-        },
-        {
-            "id": "bigod",
-            "name": "BIGOD",
-            "logo": "https://pbs.twimg.com/profile_images/1985884660866674688/A9SPxbqJ.jpg",
-            "status": "active",
-            "category": "RWA",
-            "socials": {
-                "website": "https://bingold.to/",
-                "twitter": "https://x.com/BiGODToken",
-                "discord": ""
-            },
-            "details": {
-                "description": "BIGOD is a gold-backed RWA token bringing real-world gold liquidity to blockchain, with focus on secure investment, value preservation, and community growth through tokenized gold.",
-                "announcement_url": "https://x.com/BiGODToken/status/2071423697160966587",
-                "apply_url": "https://ambassador.bingold.to/"
-            }
-        },
-        {
-            "id": "erpsachain",
-            "name": "ErpsaChain",
-            "logo": "https://pbs.twimg.com/profile_images/2071418744774283264/g9-24Z05.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://erpsachain.xyz/",
-                "twitter": "https://x.com/ErpsaChain",
-                "discord": "https://discord.com/invite/5N8JZJ7xb"
-            },
-            "details": {
-                "description": "ErpsaChain is an AI-native Layer 1 blockchain built to power global finance, digital assets, DeFi, RWAs, and autonomous AI agents, with a focus on high-performance infrastructure for the next billion users.",
-                "announcement_url": "https://x.com/ErpsaChain/status/2071464451765879260",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScQsS7Ql4S6iKqIRVdBpDr3r_7zYjl6SD3W07md2AEkZ54n3w/viewform"
-            }
-        },
-        {
-            "id": "tauntplay",
-            "name": "Taunt Play",
-            "logo": "https://pbs.twimg.com/profile_images/2054953516670894080/VoUm4md-_400x400.png",
-            "status": "active",
-            "category": "Prediction Market",
-            "socials": {
-                "website": "https://play.tauntlive.com/",
-                "twitter": "https://x.com/PlayTaunt",
-                "discord": "https://discord.com/invite/FaU8eZWp6n"
-            },
-            "details": {
-                "description": "Taunt Live powered by tauntAI: Turn any moment into a prediction.",
-                "announcement_url": "https://collective.tauntlive.com/",
-                "apply_url": "https://collective.tauntlive.com/"
-            }
-        },
-        {
-            "id": "jupiter",
-            "name": "Jupiter",
-            "logo": "https://pbs.twimg.com/profile_images/2038983410929246208/jP-6TRGH_400x400.jpg",
-            "status": "active",
-            "category": "DEX Aggregator",
-            "socials": {
-                "website": "https://jup.ag/mobile",
-                "twitter": "https://x.com/@up_mobile",
-                "discord": "https://discord.com/invite/jup"
-            },
-            "details": {
-                "description": "Jupiter is a leading Solana DEX aggregator and perpetuals exchange platform.",
-                "announcement_url": "https://x.com/jup_mobile/status/2074728976707129669",
-                "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSetFso8UmYgMXWUGgl3xpYfkUb1mJTXozW7a1ZzT5fxVJNWNA/viewform"
-            }
-        },
-        {
-            "id": "seraprotocol",
-            "name": "Sera",
-            "logo": "https://pbs.twimg.com/profile_images/2052537104597712896/NG0WBhpg.png",
-            "status": "active",
-            "category": "Stablecoins",
-            "socials": {
-                "website": "https://sera.cx/",
-                "twitter": "https://twitter.com/seraprotocol",
-                "discord": null
-            },
-            "details": {
-                "description": "Sera builds FX OnChain settlement for 70+ stablecoins, programmable money, agentic payments, instant and borderless.",
-                "announcement_url": "https://twitter.com/seraprotocol/status/2072329418878681288",
-                "apply_url": "https://ambassador.sera.cx/leaderboard"
-            }
-        },
-        {
-            "id": "tangem",
-            "name": "Tangem",
-            "logo": "https://pbs.twimg.com/profile_images/2092869608168460288/93pAdZMG_400x400.png",
-            "status": "active",
-            "category": "Wallet",
-            "socials": {
-                "website": "https://tangem.com/",
-                "twitter": "https://twitter.com/Tangem",
-                "discord": "https://discord.com/invite/sFGdnMtsnG"
-            },
-            "details": {
-                "description": "Tangem offers secure, portable hardware wallets for crypto self-custody with 6M+ wallets issued. Focus on security, utility, and mobility.",
-                "announcement_url": "https://twitter.com/Tangem/status/2073078261593121246",
-                "apply_url": "https://tangem.typeform.com/Ambassador?typeform-source=t.co"
-            }
-        },
-        {
-            "id": "insoblokai",
-            "name": "InSoBlokAI",
-            "logo": "https://pbs.twimg.com/profile_images/1826300936723038208/hFSPiOhA.jpg",
-            "status": "active",
-            "category": "Infrastructure",
-            "socials": {
-                "website": "https://insoblokai.io/",
-                "twitter": "https://twitter.com/insoblokai",
-                "discord": "https://discord.com/invite/SGDnMp58ne"
-            },
-            "details": {
-                "description": "InSoBlokAI is building the trust layer of Web3 with TasteScore™",
-                "announcement_url": "https://twitter.com/insoblokai/status/2074149523643850796",
-                "apply_url": "https://insoblokai.io/ambassador"
-            }
-        },
-        {
-            "id": "toriumnetwork",
-            "name": "Torium Network",
-            "logo": "",
-            "status": "active",
-            "category": "Mobile Mining",
-            "socials": {
-                "website": "https://torium.network/",
-                "twitter": "https://twitter.com/ToriumNetwork"
-            },
-            "details": {
-                "description": "Torium Network enables mining $TOR directly from your phone with no hardware required. Focus on accessible crypto for everyone and community-driven growth.",
-                "announcement_url": "https://twitter.com/ToriumNetwork/status/2075529072948465963",
-                "apply_url": "https://ambassador.torium.network/"
-            }
-        },
-        {
-            "id": "grey_network_ct",
-            "name": "Grey Network",
-            "logo": "https://pbs.twimg.com/profile_images/2064496927140442112/9FTPed0l.jpg",
-            "status": "active",
-            "category": "L1",
-            "socials": {
-                "website": "https://minegrey.com/",
-                "twitter": "https://twitter.com/grey_network_ct"
-            },
-            "details": {
-                "description": "Grey Network is building a scalable Layer 1 blockchain for decentralized Web3 infrastructure. Focus on global community, security, and mainnet launch.",
-                "announcement_url": "https://twitter.com/grey_network_ct/status/2073802660915154979",
-                "apply_url": "https://forms.gle/5FFN3tctLVG8axNA6"
-            }
-        },
-        {
-            "id": "coffer-so",
-            "name": "Coffer",
-            "logo": "https://pbs.twimg.com/profile_images/2095083966382682112/P4fNXB8H_400x400.jpg",
-            "status": "active",
-            "category": "DeFi",
-            "socials": {
-                "twitter": "https://twitter.com/coffer_so"
-            },
-            "details": {
-                "description": "Solana DeFi ambassador program: monthly USDC rewards for LPs who post and explain DeFi.",
-                "announcement_url": "https://x.com/coffer_so/status/2130320367839261072",
-                "apply_url": "https://apply.coffer.so/ambassadors?utm_source=twitter"
-            }
-        }
-    ]
+  "programs": [
+    {
+      "id": "solsticefi",
+      "name": "Solstice",
+      "logo": "https://pbs.twimg.com/profile_images/2070142847945154560/itaTgGE4_400x400.jpg",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "website": "https://solstice.finance/",
+        "twitter": "https://twitter.com/solsticefi",
+        "discord": "https://discord.gg/TSmeMaYty2"
+      },
+      "details": {
+        "description": "Solstice is a Solana-native DeFi protocol offering $USX stablecoin and YieldVault with delta-neutral strategies for sustainable, high-yield returns on stable assets.",
+        "announcement_url": "https://x.com/solsticefi/status/2019440979044934065",
+        "apply_url": "https://solsticeambassador.finance/"
+      }
+    },
+    {
+      "id": "bitrobotnetwork",
+      "name": "BitRobot Network",
+      "logo": "https://pbs.twimg.com/profile_images/1944823840762138624/OIse8VTq.png",
+      "status": "active",
+      "category": "AI",
+      "socials": {
+        "website": "https://bitrobot.ai/",
+        "twitter": "https://twitter.com/BitRobotNetwork",
+        "discord": "https://discord.com/invite/35q4HrekGt"
+      },
+      "details": {
+        "description": "BitRobot Network is an open robotics network accelerating embodied AI breakthroughs by combining people, robots, and computing power for decentralized robot training and validation.",
+        "announcement_url": "https://x.com/BitRobotNetwork/status/2019810487735918751",
+        "apply_url": "https://app.youform.com/forms/omzetnvh"
+      }
+    },
+    {
+      "id": "evervaluecoin",
+      "name": "EverValue Coin",
+      "logo": "https://pbs.twimg.com/profile_images/1810756431496323072/v1M1iaIA.jpg",
+      "status": "active",
+      "category": "RWA",
+      "socials": {
+        "website": "https://evervaluecoin.com/",
+        "twitter": "https://twitter.com/EverValueCoin",
+        "discord": null
+      },
+      "details": {
+        "description": "EverValue Coin (EVA) is a token backed by Bitcoin mining infrastructure, with daily increasing backing and real-world utility through transparent operations and global expansion.",
+        "announcement_url": "https://x.com/EverValueCoin/status/2019149892493660180",
+        "apply_url": "https://forms.gle/4AoABgbCiatLLiKEA"
+      }
+    },
+    {
+      "id": "predictbase",
+      "name": "PredictBase",
+      "logo": "https://pbs.twimg.com/profile_images/1996763276529848320/kB3OaQo5.jpg",
+      "status": "active",
+      "category": "Prediction Market",
+      "socials": {
+        "website": "https://predictbase.app/",
+        "twitter": "https://twitter.com/PredictBase",
+        "discord": "https://discord.com/invite/QDp7zqesgt"
+      },
+      "details": {
+        "description": "PredictBase is a decentralized prediction market platform on Base, featuring AI agents like @predibot_and $PREDI token for betting on real-world events with community-driven outcomes.",
+        "announcement_url": "https://x.com/PredictBase/status/2019175719142887481",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSe-MTzv-g7ck8W5n9Sq7Ac-q35VjDwHIMOo8UHoXngI8K39cA/viewform?usp=send_form"
+      }
+    },
+    {
+      "id": "byzanlink",
+      "name": "Byzanlink",
+      "logo": "https://pbs.twimg.com/profile_images/1932454211733602304/UEUOIGxn.jpg",
+      "status": "active",
+      "category": "RWA",
+      "socials": {
+        "website": "https://byzanlink.com/",
+        "twitter": "https://twitter.com/byzanlink",
+        "discord": "https://discord.com/invite/byzanlink"
+      },
+      "details": {
+        "description": "Byzanlink is an RWA tokenization platform bridging DeFi and TradFi, backed by Outlier Ventures and NTDPSA, enabling secure, programmable real-world asset yield and on-chain capital markets.",
+        "announcement_url": "https://x.com/byzanlink/status/2018339576314781739",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScUaK6mnJQpJhVnchDU350At-dVJuNTXyOca_6PwYI2xClxzw/viewform"
+      }
+    },
+    {
+      "id": "doublezero",
+      "name": "DoubleZero",
+      "logo": "https://pbs.twimg.com/profile_images/1895599744740687872/0by1kVMF.png",
+      "status": "active",
+      "category": "Infrastructure",
+      "socials": {
+        "website": "https://doublezero.xyz/",
+        "twitter": "https://twitter.com/doublezero",
+        "discord": "https://discord.com/invite/doublezerotech"
+      },
+      "details": {
+        "description": "DoubleZero is building a dedicated internet layer optimized for blockchains, crypto, AI, and real-time applications with high performance and low latency; raised significant funding for scalable on-chain infrastructure.",
+        "announcement_url": "https://twitter.com/doublezero/status/2015809190032224386",
+        "apply_url": "https://airtable.com/appOmC1gJIOnsQMZj/pagzCBxHPv4c3VBHN/form"
+      }
+    },
+    {
+      "id": "gohome_token",
+      "name": "GoHome",
+      "logo": "https://pbs.twimg.com/profile_images/2133523850369318912/ENKF9SSg_400x400.jpg",
+      "status": "active",
+      "category": "Meme",
+      "socials": {
+        "website": "https://gohome.org/",
+        "twitter": "https://twitter.com/GoHome_Token",
+        "discord": "https://discord.com/invite/y5MQ5SQV9m"
+      },
+      "details": {
+        "description": "GoHome is a community-driven meme token on Solana emphasizing fun, long-term cult narratives, zero toxicity, and rewards through staking, trading, memes, contests, and NFT drops.",
+        "announcement_url": "https://x.com/GoHome_Token/status/2003027120465858573",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSf-xiaN3JJqFX9MWSQz74l7wh7moNOBhN7NTUh_4x5P2xFrOg/viewform?usp=header"
+      }
+    },
+    {
+      "id": "gbm_auction",
+      "name": "GBM Auctions",
+      "logo": "https://pbs.twimg.com/profile_images/1930239358818279424/oCVvRIa-.jpg",
+      "status": "active",
+      "category": "NFT",
+      "socials": {
+        "website": "https://web3.gbm.auction/",
+        "twitter": "https://twitter.com/GBMauction",
+        "discord": "https://discord.com/invite/gbmauction"
+      },
+      "details": {
+        "description": "GBM is a win-win auction system where outbid bidders earn rewards; processed $200M+ in volume with $6M+ earned by participants, focused on fair NFT and asset auctions.",
+        "announcement_url": "https://twitter.com/GBMauction/status/2016420504866013343",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScfSkVy9AquT0BrLT1Cbv2WRAomx_oSyzd4cK2etxK1UMY7Aw/viewform?usp=header"
+      }
+    },
+    {
+      "id": "concordium",
+      "name": "Concordium",
+      "logo": "https://pbs.twimg.com/profile_images/1978442388143054848/o-meSVuS.png",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://concordium.com/",
+        "twitter": "https://x.com/Concordium",
+        "discord": "https://discord.com/invite/GpKGE2hCFx"
+      },
+      "details": {
+        "description": "Concordium is a privacy-focused Layer-1 blockchain for trust, identity, compliance, and real-world adoption; expanding global communities with ambassadors, regional mods, and builders.",
+        "announcement_url": "https://x.com/ConcordiumHub/status/2014275861462016071",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSekzULpc11zs9EWRGfhRK0hzKmyclTJIQ4F7lTfD4o9lO3AcQ/viewform"
+      }
+    },
+    {
+      "id": "venusprotocol",
+      "name": "Venus Protocol",
+      "logo": "https://pbs.twimg.com/profile_images/1942208446868185088/YbdsNx5f_400x400.jpg",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "website": "https://venus.io/",
+        "twitter": "https://twitter.com/VenusProtocol",
+        "discord": null
+      },
+      "details": {
+        "description": "Venus Protocol is an open-source money market infrastructure on BNB Chain, enabling lending, borrowing, and DeFi innovations with flux updates and cross-chain features.",
+        "announcement_url": "https://x.com/VenusStars_io/status/2014699643746320703",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfhdvnB2FQp9sL3rSVlNkdJJVmpbRvDuC5BQRuGkHX7_PiHmw/viewform"
+      }
+    },
+    {
+      "id": "trize_io",
+      "name": "T-RIZE",
+      "logo": "https://pbs.twimg.com/profile_images/1853190625346441216/ZFydzs7N.jpg",
+      "status": "active",
+      "category": "RWA",
+      "socials": {
+        "website": "https://trize.io/",
+        "twitter": "https://twitter.com/trize_io",
+        "discord": "https://discord.com/invite/trize"
+      },
+      "details": {
+        "description": "T-RIZE is an institutional-grade RWA tokenization infrastructure platform combining machine learning with blockchain, enabling secure, compliant real-world asset tokenization; official member of Canton Network with $RIZE token listed on major exchanges like Kraken.",
+        "announcement_url": "https://twitter.com/trize_io/status/2014473148956029219",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeSay1xwtiB59FzI27hAHmvSn7K_is5X6Pyw1-xCx-1afiC5g/viewform"
+      }
+    },
+    {
+      "id": "standx_official",
+      "name": "StandX",
+      "logo": "https://pbs.twimg.com/profile_images/2005237613246959616/UHa0DROv.jpg",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "website": "https://standx.com/",
+        "twitter": "https://twitter.com/StandX_Official",
+        "discord": "https://discord.com/invite/standx"
+      },
+      "details": {
+        "description": "StandX is a perpetuals trading platform on BNB and Solana, featuring auto yield-bearing $DUSD collateral, public mainnet live with perps trading, points programs, and rewards for makers and traders.",
+        "announcement_url": "https://twitter.com/StandX_Official/status/2014637164479250810",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfpnOUHxFHd7sUXVOuPPF1Sji_A1l9kVpcly0Uzg2oshNja9w/viewform"
+      }
+    },
+    {
+      "id": "tradehotstuff",
+      "name": "Hotstuff",
+      "logo": "https://pbs.twimg.com/profile_images/1989969985134104576/wrI1okZ5.png",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "website": "https://hotstuff.trade/",
+        "twitter": "https://twitter.com/tradehotstuff",
+        "discord": "https://discord.com/invite/tradehotstuff"
+      },
+      "details": {
+        "description": "Hotstuff is a DeFi-native Layer 1 blockchain with a high-performance on-chain order book and programmable finance routing layer, connecting trading to global fiat rails for seamless, confidential DeFi.",
+        "announcement_url": "https://twitter.com/tradehotstuff/status/2013623858285129948",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSd2K33IgeCyKNOLYGl6jk0DJSk1HVeh8iDBIAk-C4c2YrU_ew/viewform?usp=send_form"
+      }
+    },
+    {
+      "id": "trebleswap",
+      "name": "Treble",
+      "logo": "https://pbs.twimg.com/profile_images/1928181408838610945/AqG5pk7x.png",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "website": "https://trebleswap.com/",
+        "twitter": "https://twitter.com/TrebleSwap",
+        "discord": null
+      },
+      "details": {
+        "description": "Treble is the first V4 DEX and DeFi Hub on Base, enabling launch, swap, farm, spend, and more with DeFAI features and native $TREB token for seamless on-chain trading and liquidity.",
+        "announcement_url": "https://twitter.com/TrebleSwap/status/2013388276170661929",
+        "apply_url": "https://treble.fillout.com/t/8xLaBSNnhKus"
+      }
+    },
+    {
+      "id": "injective",
+      "name": "Injective",
+      "logo": "https://pbs.twimg.com/profile_images/2008249187247198208/dqq6ivEi.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://injective.com/",
+        "twitter": "https://twitter.com/injective",
+        "discord": "https://discord.com/invite/injective"
+      },
+      "details": {
+        "description": "Injective is a blockchain built for finance, offering high-speed trading and advanced DeFi capabilities.",
+        "announcement_url": "https://x.com/injective/status/1932486719535829459",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSd5v9hi2pZz8lI3PEhd3_oQXs4QZm6Mq5tPPO5pGQUgHCCWTQ/viewform"
+      }
+    },
+    {
+      "id": "midnightntwrk",
+      "name": "Midnight",
+      "logo": "https://pbs.twimg.com/profile_images/1707073625214582784/MsMpvtzV.jpg",
+      "status": "active",
+      "category": "Privacy",
+      "socials": {
+        "website": "https://midnight.network/",
+        "twitter": "https://twitter.com/MidnightNtwrk",
+        "discord": "https://discord.com/invite/midnightnetwork"
+      },
+      "details": {
+        "description": "Midnight is an innovative blockchain empowering ground-breaking apps that safeguard sensitive commercial and personal data.",
+        "announcement_url": "https://x.com/MidnightNtwrk/status/2012237602133352740",
+        "apply_url": "https://mpc.midnight.network/midnight-ambassador"
+      }
+    },
+    {
+      "id": "nexo",
+      "name": "Nexo",
+      "logo": "https://pbs.twimg.com/profile_images/1851979907858939904/W6rmWAvR.jpg",
+      "status": "active",
+      "category": "Finance",
+      "socials": {
+        "website": "https://nexo.com/",
+        "twitter": "https://twitter.com/Nexo",
+        "discord": null
+      },
+      "details": {
+        "description": "Nexo is the premier digital assets wealth platform for growing, trading, borrowing, and earning on digital assets.",
+        "announcement_url": "https://nexo.com/ambassadors",
+        "apply_url": "https://nexo.com/ambassadors"
+      }
+    },
+    {
+      "id": "hedera",
+      "name": "Hedera",
+      "logo": "https://pbs.twimg.com/profile_images/1657693585234337792/0Y5Y6bnW.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://hedera.com/",
+        "twitter": "https://twitter.com/hedera",
+        "discord": "https://discord.com/invite/hederahashgraph"
+      },
+      "details": {
+        "description": "Hedera is an enterprise-grade public network built on hashgraph consensus.",
+        "announcement_url": "https://hedera.com/ambassador-program/",
+        "apply_url": "https://hedera.com/ambassador-program/"
+      }
+    },
+    {
+      "id": "alchemypay",
+      "name": "Alchemy Pay",
+      "logo": "https://pbs.twimg.com/profile_images/1875008116116557824/UOPehQMZ.jpg",
+      "status": "active",
+      "category": "Payment",
+      "socials": {
+        "website": "https://alchemypay.org/",
+        "twitter": "https://twitter.com/AlchemyPay",
+        "discord": "https://discord.com/invite/alchemypay"
+      },
+      "details": {
+        "description": "Alchemy Pay is a fiat-crypto payment gateway bridging fiat and crypto global economies.",
+        "announcement_url": "https://alchemypay.org/global-ambassador-programy",
+        "apply_url": "https://alchemypay.org/global-ambassador-program"
+      }
+    },
+    {
+      "id": "hedra_labs",
+      "name": "Hedra",
+      "logo": "https://pbs.twimg.com/profile_images/2112663692974477312/7ab3zwcO_400x400.jpg",
+      "status": "active",
+      "category": "AI",
+      "socials": {
+        "website": "https://www.hedra.com/",
+        "twitter": "https://twitter.com/hedra_labs",
+        "discord": "https://discord.com/invite/KXeUUa6cXD"
+      },
+      "details": {
+        "description": "Hedra is the most productive way to go from idea to content, leveraging generative video and image models.",
+        "announcement_url": "https://x.com/hedra_labs/status/2012264797300211999",
+        "apply_url": "https://partners.dub.co/hedra"
+      }
+    },
+    {
+      "id": "pivx",
+      "name": "PIVX",
+      "logo": "https://pbs.twimg.com/profile_images/2131414670187651072/JNKqOZ0P_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://pivx.org/",
+        "twitter": "https://twitter.com/_PIVX",
+        "discord": "https://discord.com/invite/pivx"
+      },
+      "details": {
+        "description": "PIVX is a privacy-focused cryptocurrency that believes in keeping your data secure while transacting online.",
+        "announcement_url": "https://x.com/_PIVX/status/1965038209022263804",
+        "apply_url": "https://pivx.org/ambassador-program"
+      }
+    },
+    {
+      "id": "rootstock_io",
+      "name": "Rootstock",
+      "logo": "https://pbs.twimg.com/profile_images/1980998175507828736/UpCHtR56.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://rootstock.io/",
+        "twitter": "https://twitter.com/rootstock_io",
+        "discord": "https://discord.com/invite/rootstock"
+      },
+      "details": {
+        "description": "Rootstock is Bitcoin's DeFi layer, established in 2015, enabling BTCFi.",
+        "announcement_url": "https://x.com/rootstock_io/status/2011090989633720356",
+        "apply_url": "https://rootstockers.brandchamp.io/apply"
+      }
+    },
+    {
+      "id": "get_optimum",
+      "name": "Optimum",
+      "logo": "https://pbs.twimg.com/profile_images/2041555783922675712/Y-FMRQHf_400x400.jpg",
+      "status": "active",
+      "category": "Infrastructure",
+      "socials": {
+        "website": "https://www.getoptimum.xyz/",
+        "twitter": "https://twitter.com/get_optimum",
+        "discord": "https://discord.com/invite/getoptimum"
+      },
+      "details": {
+        "description": "Optimum is a turbocharged data propagation layer for any blockchain, powered by RLNC for efficient, decentralized performance.",
+        "announcement_url": "https://x.com/get_optimum/status/2006072420428571002",
+        "apply_url": "https://tally.so/r/VLEV1E"
+      }
+    },
+    {
+      "id": "hela_network",
+      "name": "HeLa Labs",
+      "logo": "https://pbs.twimg.com/profile_images/2070406715477245952/yjpaF8BB_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://helalabs.com/",
+        "twitter": "https://twitter.com/Hela_Network",
+        "discord": "https://discord.com/invite/helalabs"
+      },
+      "details": {
+        "description": "HeLa is an AI-native Layer 1 blockchain for human-AI collaboration, combining personalized AI with native yields on one chain.",
+        "announcement_url": "https://helalabs.com/blog/hela-ambassador-program-2-0",
+        "apply_url": "https://ambassador.helalabs.com/"
+      }
+    },
+    {
+      "id": "axisrobotics",
+      "name": "Axis AI",
+      "logo": "https://pbs.twimg.com/profile_images/2084549509854740480/_Ut8jyyD_400x400.jpg",
+      "status": "active",
+      "category": "AI",
+      "socials": {
+        "website": "https://axisrobotics.ai/",
+        "twitter": "https://twitter.com/axisrobotics",
+        "discord": "https://discord.gg/raKBBYrSBe"
+      },
+      "details": {
+        "description": "Axis AI is an entropy reduction machine focused on transferring human intelligence into robotics general intelligence, built collaboratively.",
+        "announcement_url": "https://discord.com/channels/1447846489622581394/1447952593551626444/1460531744095866921",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfdCw69lykmGlI60wC-C97T3CmzN_T35AVV1R-N7ukG2I6w4A/viewform"
+      }
+    },
+    {
+      "id": "saharaai",
+      "name": "Sahara AI",
+      "logo": "https://pbs.twimg.com/profile_images/2036127147329462276/w878A4Vk_400x400.jpg",
+      "status": "active",
+      "category": "AI",
+      "socials": {
+        "website": "https://saharaai.com/",
+        "twitter": "https://twitter.com/SaharaAI",
+        "discord": "https://discord.com/invite/sahara-ai"
+      },
+      "details": {
+        "description": "Sahara AI is a full-stack, AI-native blockchain platform enabling users to build, contribute to, and monetize AI in an open ecosystem.",
+        "announcement_url": "https://saharaai.com/blog/ambassador-program",
+        "apply_url": "https://saharaai.com/community/ambassador-program"
+      }
+    },
+    {
+      "id": "shardeum",
+      "name": "Shardeum",
+      "logo": "https://pbs.twimg.com/profile_images/1808852486402211840/4B19YQz_.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://shardeum.org/",
+        "twitter": "https://twitter.com/shardeum",
+        "discord": "https://discord.gg/shardeum"
+      },
+      "details": {
+        "description": "Shardeum is a scalable Layer 1 blockchain building a homegrown onchain ecosystem, focused on accessibility and dApps for India and beyond.",
+        "announcement_url": "https://shardeum.org/blog/shardeum-ambassador-program",
+        "apply_url": "https://shardeum.org/ambassador-program"
+      }
+    },
+    {
+      "id": "interlink_itlg",
+      "name": "Interlink Network",
+      "logo": "https://pbs.twimg.com/profile_images/1950520988631719936/GIAXJMKx.jpg",
+      "status": "active",
+      "category": "DePIN",
+      "socials": {
+        "website": "https://linkvault.interlinklabs.ai/",
+        "twitter": "https://twitter.com/inter_link",
+        "discord": "https://discord.com/invite/interlink"
+      },
+      "details": {
+        "description": "Interlink Network builds a verified human network in Web3, focusing on real users, not bots, with tokens like $ITLG and $ITL.",
+        "announcement_url": "https://x.com/inter_link/status/1917418206509293943",
+        "apply_url": "https://tally.so/r/3EAk7o"
+      }
+    },
+    {
+      "id": "trylimitless",
+      "name": "Limitless",
+      "logo": "https://pbs.twimg.com/profile_images/2046574744489926656/5LUl3aBY_400x400.jpg",
+      "status": "active",
+      "category": "Prediction Market",
+      "socials": {
+        "website": "https://limitless.exchange/pro",
+        "twitter": "https://twitter.com/trylimitless",
+        "discord": "https://docs.google.com/forms/d/e/1FAIpQLSf9wwdob0QudOxTZOV_AcCIGutFLnAhtfg-NxqPr8gq3VSXqg/viewform"
+      },
+      "details": {
+        "description": "Limitless enables nonstop hourly and daily prediction markets for crypto and stock prices, allowing users to trade anytime with over $750M+ in volume.",
+        "announcement_url": "https://twitter.com/trylimitless/status/1986433950278165004",
+        "apply_url": "https://t.co/rz96tDLPvE"
+      }
+    },
+    {
+      "id": "arbitrum",
+      "name": "Arbitrum",
+      "logo": "https://pbs.twimg.com/profile_images/1952411676621295616/KUOmiy3l.jpg",
+      "status": "active",
+      "category": "L2",
+      "socials": {
+        "website": "https://arbitrum.io",
+        "twitter": "https://twitter.com/arbitrum",
+        "discord": "https://discord.com/invite/arbitrum"
+      },
+      "details": {
+        "description": "Arbitrum is an Ethereum Layer 2 scaling solution offering secure, fast, cheap, and EVM-compatible transactions for an onchain ecosystem for all.",
+        "announcement_url": "https://arbitrum.foundation/ambassador",
+        "apply_url": "https://arbitrum.foundation/ambassador"
+      }
+    },
+    {
+      "id": "quillaudits_ai",
+      "name": "QuillAudits",
+      "logo": "https://pbs.twimg.com/profile_images/2008837129741508608/xeZxuh0j.jpg",
+      "status": "active",
+      "category": "Security",
+      "socials": {
+        "website": "https://www.quillaudits.com/",
+        "twitter": "https://twitter.com/QuillAudits_AI",
+        "discord": "https://discord.gg/C6M2eQZagw"
+      },
+      "details": {
+        "description": "QuillAudits is a leading blockchain security auditor with 7+ years of experience, securing over 1M+ lines of code and 1400+ clients including StarkWare, Taiko, and ZetaChain, offering next-gen audits, KYC, and on-chain monitoring.",
+        "announcement_url": "https://www.quillaudits.com/ambassador-program",
+        "apply_url": "https://www.quillaudits.com/ambassador-program"
+      }
+    },
+    {
+      "id": "oasisprotocol",
+      "name": "Oasis Protocol",
+      "logo": "https://pbs.twimg.com/profile_images/2028440099080323072/7CnkwhYL_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://oasis.net/",
+        "twitter": "https://twitter.com/OasisProtocol",
+        "discord": "https://discord.com/invite/BQCxwhT5wS"
+      },
+      "details": {
+        "description": "Oasis Protocol is a privacy-enabled blockchain platform with confidential compute via Sapphire Paratime, empowering responsible data usage, Web3 privacy, and secure AI applications.",
+        "announcement_url": "https://oasis.net/blog/introducing-sentinels-ambassadors-program",
+        "apply_url": "https://oasisrose.garden/oasis-ambassador-program/"
+      }
+    },
+    {
+      "id": "goldfishggbr",
+      "name": "Goldfish",
+      "logo": "https://pbs.twimg.com/profile_images/2118678015173406720/m56UGvKu_400x400.jpg",
+      "status": "active",
+      "category": "GameFi",
+      "socials": {
+        "website": "https://goldfishgold.com/",
+        "twitter": "https://twitter.com/goldfishggbr",
+        "discord": null
+      },
+      "details": {
+        "description": "Goldfish is a fun, community-driven GameFi project offering engaging gameplay, rewards, and a monthly $5,000 reward pool for active ambassadors and content creators.",
+        "announcement_url": "https://ambassador.goldfishgold.com/",
+        "apply_url": "https://ambassador.goldfishgold.com/apply"
+      }
+    },
+    {
+      "id": "dzap_io",
+      "name": "DZap",
+      "logo": "https://pbs.twimg.com/profile_images/1929484623412633600/axOBrc8H_400x400.jpg",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "website": "https://dzap.io/",
+        "twitter": "https://twitter.com/dzap_io",
+        "discord": null
+      },
+      "details": {
+        "description": "DZap is a unified DeFi execution layer providing seamless access across 100+ chains and providers, with powerful tools for builders, traders, and liquidity providers.",
+        "announcement_url": "https://x.com/dzap_io/status/2031764146367451587",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdiHQ3z3PNKu28OZTTtz5HvT-IjRY0UhmM70fNRLFAahY5VGQ/viewform"
+      }
+    },
+    {
+      "id": "wheelx_fi",
+      "name": "WheelX",
+      "logo": "https://pbs.twimg.com/profile_images/1945645513077821441/vXFXoAyo_400x400.jpg",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "website": "https://wheelx.fi/",
+        "twitter": "https://twitter.com/WheelX_fi",
+        "discord": null
+      },
+      "details": {
+        "description": "WheelX is a DeFi platform offering innovative yield strategies, liquidity solutions, and on-chain trading experiences with strong community incentives.",
+        "announcement_url": "https://x.com/WheelX_fi/status/2016485648040120387",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScLNb9kFJ8F7AY7oY89DV62GPcBwpyn9-hI7MPAuqQLmNWhQw/viewform"
+      }
+    },
+    {
+      "id": "dfusionai",
+      "name": "dFusion AI",
+      "logo": "https://pbs.twimg.com/profile_images/1784806051214454784/9V8vd93X_400x400.png",
+      "status": "active",
+      "category": "AI",
+      "socials": {
+        "website": "https://www.dfusion.ai/",
+        "twitter": "https://twitter.com/dFusionAI",
+        "discord": null
+      },
+      "details": {
+        "description": "dFusion AI combines AI fact-checking with decentralized consensus through Vericore, building a truth-verified internet via semantic intelligence and community-driven data subnets.",
+        "announcement_url": "https://x.com/dFusionAI/status/2023405550294413817",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdyvwETfMsnM2BG-cIa2uxhrL76w1XOMPXbHiWTQDvcsAYcLg/viewform"
+      }
+    },
+    {
+      "id": "retium",
+      "name": "Retium",
+      "logo": "https://pbs.twimg.com/profile_images/1981948122298306560/6G0E6y6n_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://retium.org/",
+        "twitter": "https://x.com/RetiumChain",
+        "discord": "https://discord.com/invite/yrP3nCCwpg"
+      },
+      "details": {
+        "description": "Retium is a multi-dimensional Layer-1 blockchain built on mathematical principles (prime-linking architecture) for high scalability, instant finality, and parallel block processing. Focused on infrastructure for DeFi, DAOs, NFTs, RWAs, and real-world applications.",
+        "announcement_url": "https://x.com/RetiumChain/status/2060168447682908536",
+        "apply_url": "https://x.com/RetiumChain/status/2060168447682908536"
+      }
+    },
+    {
+      "id": "zbit",
+      "name": "zBit",
+      "logo": "https://pbs.twimg.com/profile_images/2010627676718125056/L9WHm2gp_400x400.jpg",
+      "status": "active",
+      "category": "Exchange",
+      "socials": {
+        "website": "https://zbit.com/",
+        "twitter": "https://x.com/zBit_Official",
+        "discord": null
+      },
+      "details": {
+        "description": "zBit is a beginner-friendly cryptocurrency trading platform offering spot and futures markets, with a focus on secure, efficient, and user-friendly digital asset trading services globally.",
+        "announcement_url": "https://x.com/zBit_Official",
+        "apply_url": "https://ajxxbwz9cn2.sg.larksuite.com/share/base/form/shrlg9NppoYObArCn2A3Fp7dlub"
+      }
+    },
+    {
+      "id": "soneium",
+      "name": "Soneium",
+      "logo": "https://pbs.twimg.com/profile_images/2121154537226645504/VmtbIiFn_400x400.jpg",
+      "status": "active",
+      "category": "L2",
+      "socials": {
+        "website": "https://soneium.org/",
+        "twitter": "https://x.com/soneium",
+        "discord": "https://discord.gg/soneium"
+      },
+      "details": {
+        "description": "Soneium is an Ethereum Layer 2 blockchain developed by Sony Block Solutions Labs, designed to inspire emotion, empower creativity, and drive mainstream Web3 adoption through entertainment, community, and developer tools.",
+        "announcement_url": "https://x.com/soneium/status/2071869345433788658",
+        "apply_url": "https://form.typeform.com/to/yXfi1CeG?typeform-source=soneium.org"
+      }
+    },
+    {
+      "id": "ploplo",
+      "name": "PloPlo",
+      "logo": "https://pbs.twimg.com/profile_images/2048760828070129666/k1ZM4030.jpg",
+      "status": "active",
+      "category": "AI, NFT",
+      "socials": {
+        "website": "https://ploplo.ai/",
+        "twitter": "https://x.com/0xploplo",
+        "discord": "https://discord.com/invite/853KBmEGP9"
+      },
+      "details": {
+        "description": "PloPlo is an AI-powered Web3 companion and virtual pet NFT project with evolving gameplay, on-chain ownership, and integration in the Ritual ecosystem, focused on imagination, exploration, and community building.",
+        "announcement_url": "https://x.com/0xploplo/status/2077019176951009414",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSeakuhvVuKTDAamhpwztNzy7SXJzgHe_eT9pYLDuQEx4cJ4PA/viewform?usp=send_form"
+      }
+    },
+    {
+      "id": "crabx",
+      "name": "CrabX",
+      "logo": "https://pbs.twimg.com/profile_images/1991471609232908288/YPV6N02k.jpg",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "website": "https://crabx.com/",
+        "twitter": "https://x.com/crabex_official",
+        "discord": ""
+      },
+      "details": {
+        "description": "CrabX is a next-generation CEX powered by AI agents and prediction markets, using CDeFi to build a smarter digital asset ecosystem with focus on community growth and global expansion.",
+        "announcement_url": "https://x.com/crabex_official/status/2074811682858414479",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSf0e58MFM6N5qKOB97f2WprkJ2OCuXBmadZ2Eb0Lsn5jfMmaA/viewform"
+      }
+    },
+    {
+      "id": "allbridge",
+      "name": "Allbridge",
+      "logo": "https://pbs.twimg.com/profile_images/1667191904545505281/bbm43TM7.jpg",
+      "status": "active",
+      "category": "Infrastructure",
+      "socials": {
+        "website": "https://allbridge.io/",
+        "twitter": "https://x.com/Allbridge_io",
+        "discord": "https://discord.com/invite/TY4AHMkyv8"
+      },
+      "details": {
+        "description": "Allbridge provides simple, modern, and reliable cross-chain asset transfers. Allbridge Next focuses on enhanced cross-chain experiences with ambassador programs rewarding content creation and on-chain volume.",
+        "announcement_url": "https://x.com/Allbridge_io/status/2072296688442581164",
+        "apply_url": "https://next.allbridge.io/ambassadors"
+      }
+    },
+    {
+      "id": "bigod",
+      "name": "BIGOD",
+      "logo": "https://pbs.twimg.com/profile_images/1985884660866674688/A9SPxbqJ.jpg",
+      "status": "active",
+      "category": "RWA",
+      "socials": {
+        "website": "https://bingold.to/",
+        "twitter": "https://x.com/BiGODToken",
+        "discord": ""
+      },
+      "details": {
+        "description": "BIGOD is a gold-backed RWA token bringing real-world gold liquidity to blockchain, with focus on secure investment, value preservation, and community growth through tokenized gold.",
+        "announcement_url": "https://x.com/BiGODToken/status/2071423697160966587",
+        "apply_url": "https://ambassador.bingold.to/"
+      }
+    },
+    {
+      "id": "erpsachain",
+      "name": "ErpsaChain",
+      "logo": "https://pbs.twimg.com/profile_images/2071418744774283264/g9-24Z05.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://erpsachain.xyz/",
+        "twitter": "https://x.com/ErpsaChain",
+        "discord": "https://discord.com/invite/5N8JZJ7xb"
+      },
+      "details": {
+        "description": "ErpsaChain is an AI-native Layer 1 blockchain built to power global finance, digital assets, DeFi, RWAs, and autonomous AI agents, with a focus on high-performance infrastructure for the next billion users.",
+        "announcement_url": "https://x.com/ErpsaChain/status/2071464451765879260",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScQsS7Ql4S6iKqIRVdBpDr3r_7zYjl6SD3W07md2AEkZ54n3w/viewform"
+      }
+    },
+    {
+      "id": "tauntplay",
+      "name": "Taunt Play",
+      "logo": "https://pbs.twimg.com/profile_images/2054953516670894080/VoUm4md-_400x400.png",
+      "status": "active",
+      "category": "Prediction Market",
+      "socials": {
+        "website": "https://play.tauntlive.com/",
+        "twitter": "https://x.com/PlayTaunt",
+        "discord": "https://discord.com/invite/FaU8eZWp6n"
+      },
+      "details": {
+        "description": "Taunt Live powered by tauntAI: Turn any moment into a prediction.",
+        "announcement_url": "https://collective.tauntlive.com/",
+        "apply_url": "https://collective.tauntlive.com/"
+      }
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "logo": "https://pbs.twimg.com/profile_images/2038983410929246208/jP-6TRGH_400x400.jpg",
+      "status": "active",
+      "category": "DEX Aggregator",
+      "socials": {
+        "website": "https://jup.ag/mobile",
+        "twitter": "https://x.com/@up_mobile",
+        "discord": "https://discord.com/invite/jup"
+      },
+      "details": {
+        "description": "Jupiter is a leading Solana DEX aggregator and perpetuals exchange platform.",
+        "announcement_url": "https://x.com/jup_mobile/status/2074728976707129669",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSetFso8UmYgMXWUGgl3xpYfkUb1mJTXozW7a1ZzT5fxVJNWNA/viewform"
+      }
+    },
+    {
+      "id": "seraprotocol",
+      "name": "Sera",
+      "logo": "https://pbs.twimg.com/profile_images/2052537104597712896/NG0WBhpg.png",
+      "status": "active",
+      "category": "Stablecoins",
+      "socials": {
+        "website": "https://sera.cx/",
+        "twitter": "https://twitter.com/seraprotocol",
+        "discord": null
+      },
+      "details": {
+        "description": "Sera builds FX OnChain settlement for 70+ stablecoins, programmable money, agentic payments, instant and borderless.",
+        "announcement_url": "https://twitter.com/seraprotocol/status/2072329418878681288",
+        "apply_url": "https://ambassador.sera.cx/leaderboard"
+      }
+    },
+    {
+      "id": "tangem",
+      "name": "Tangem",
+      "logo": "https://pbs.twimg.com/profile_images/2092869608168460288/93pAdZMG_400x400.png",
+      "status": "active",
+      "category": "Wallet",
+      "socials": {
+        "website": "https://tangem.com/",
+        "twitter": "https://twitter.com/Tangem",
+        "discord": "https://discord.com/invite/sFGdnMtsnG"
+      },
+      "details": {
+        "description": "Tangem offers secure, portable hardware wallets for crypto self-custody with 6M+ wallets issued. Focus on security, utility, and mobility.",
+        "announcement_url": "https://twitter.com/Tangem/status/2073078261593121246",
+        "apply_url": "https://tangem.typeform.com/Ambassador?typeform-source=t.co"
+      }
+    },
+    {
+      "id": "insoblokai",
+      "name": "InSoBlokAI",
+      "logo": "https://pbs.twimg.com/profile_images/1826300936723038208/hFSPiOhA.jpg",
+      "status": "active",
+      "category": "Infrastructure",
+      "socials": {
+        "website": "https://insoblokai.io/",
+        "twitter": "https://twitter.com/insoblokai",
+        "discord": "https://discord.com/invite/SGDnMp58ne"
+      },
+      "details": {
+        "description": "InSoBlokAI is building the trust layer of Web3 with TasteScore™",
+        "announcement_url": "https://twitter.com/insoblokai/status/2074149523643850796",
+        "apply_url": "https://insoblokai.io/ambassador"
+      }
+    },
+    {
+      "id": "toriumnetwork",
+      "name": "Torium Network",
+      "logo": "",
+      "status": "active",
+      "category": "Mobile Mining",
+      "socials": {
+        "website": "https://torium.network/",
+        "twitter": "https://twitter.com/ToriumNetwork"
+      },
+      "details": {
+        "description": "Torium Network enables mining $TOR directly from your phone with no hardware required. Focus on accessible crypto for everyone and community-driven growth.",
+        "announcement_url": "https://twitter.com/ToriumNetwork/status/2075529072948465963",
+        "apply_url": "https://ambassador.torium.network/"
+      }
+    },
+    {
+      "id": "grey_network_ct",
+      "name": "Grey Network",
+      "logo": "https://pbs.twimg.com/profile_images/2064496927140442112/9FTPed0l.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "website": "https://minegrey.com/",
+        "twitter": "https://twitter.com/grey_network_ct"
+      },
+      "details": {
+        "description": "Grey Network is building a scalable Layer 1 blockchain for decentralized Web3 infrastructure. Focus on global community, security, and mainnet launch.",
+        "announcement_url": "https://twitter.com/grey_network_ct/status/2073802660915154979",
+        "apply_url": "https://forms.gle/5FFN3tctLVG8axNA6"
+      }
+    },
+    {
+      "id": "coffer-so",
+      "name": "Coffer",
+      "logo": "https://pbs.twimg.com/profile_images/2095083966382682112/P4fNXB8H_400x400.jpg",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "twitter": "https://twitter.com/coffer_so"
+      },
+      "details": {
+        "description": "Solana DeFi ambassador program: monthly USDC rewards for LPs who post and explain DeFi.",
+        "announcement_url": "https://x.com/coffer_so/status/2130320367839261072",
+        "apply_url": "https://apply.coffer.so/ambassadors?utm_source=twitter"
+      },
+      "date_added": "2026-12-19"
+    },
+    {
+      "id": "uxuy",
+      "name": "UXUY",
+      "logo": "https://pbs.twimg.com/profile_images/2129844184739930113/lCkY1ZyL_400x400.jpg",
+      "status": "active",
+      "category": "Wallet",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/uxuycom"
+      },
+      "details": {
+        "description": "Season 2 ambassador program for creators with 5,000+ X followers: USD rewards and official amplification. Applications close Dec 20, 2026.",
+        "announcement_url": "https://x.com/uxuycom/status/2131026162801602713",
+        "apply_url": "https://forms.gle/ZeCXqWfngC9eGY996"
+      }
+    },
+    {
+      "id": "startale",
+      "name": "Startale",
+      "logo": "https://pbs.twimg.com/profile_images/2105653580829179904/yXIjKe9D_400x400.jpg",
+      "status": "active",
+      "category": "L2",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/StartaleApp"
+      },
+      "details": {
+        "description": "Campus Ambassador Program for student creators: $3,000 pool, applications open until Dec 31, 2026 in eligible regions.",
+        "announcement_url": "https://x.com/StartaleApp/status/2132672006399357408",
+        "apply_url": "https://startale.com/en/app/ambassador"
+      }
+    },
+    {
+      "id": "vara-network",
+      "name": "Vara Network",
+      "logo": "https://pbs.twimg.com/profile_images/2130322807204495360/pjdOh5yk_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/varanetwork"
+      },
+      "details": {
+        "description": "Ambassador program for developers, content creators, event organizers and translators. Merit-based task incentives, no deadline.",
+        "announcement_url": "https://x.com/varanetwork/status/1618294303822065666",
+        "apply_url": "https://vara.network/ambassadors/apply"
+      }
+    },
+    {
+      "id": "etc-grants-dao",
+      "name": "ETC Grants DAO",
+      "logo": "https://pbs.twimg.com/profile_images/1558154814986473473/hvFWXRD0_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/etcgrantsdao"
+      },
+      "details": {
+        "description": "Ambassador Program 2.0 recruiting worldwide: student, community and content tracks, 1 point = 1 ETC after trial month.",
+        "announcement_url": "https://x.com/etcgrantsdao/status/1943303992446255413",
+        "apply_url": "https://forms.gle/jkeSauWbSpScvuAEA"
+      }
+    },
+    {
+      "id": "action-model",
+      "name": "Action Model",
+      "logo": "https://pbs.twimg.com/profile_images/1993647821992701952/1UJZFUhu_400x400.jpg",
+      "status": "active",
+      "category": "AI",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/ActionModelAI"
+      },
+      "details": {
+        "description": "First Ambassador cohort applications open: rewards, early access and community pool for creators.",
+        "announcement_url": "https://x.com/ActionModelAI/status/2133569060738891856",
+        "apply_url": "https://actionmodel.com/ambassadors"
+      }
+    },
+    {
+      "id": "orb-exchange",
+      "name": "ORB",
+      "logo": "https://pbs.twimg.com/profile_images/2108760507507445761/MRWayGc5_400x400.jpg",
+      "status": "active",
+      "category": "Exchange",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/orb_Exchange"
+      },
+      "details": {
+        "description": "Ambassador tiers paying 40 to 300+ USDT weekly plus up to 3,000 USDT bonus. 20 country seats, one-month term.",
+        "announcement_url": "https://x.com/orb_Exchange/status/2130907694479691840",
+        "apply_url": "https://x.com/orb_Exchange/status/2130907694479691840"
+      }
+    },
+    {
+      "id": "zoi-network",
+      "name": "Zoi Network",
+      "logo": "https://pbs.twimg.com/profile_images/2093418462743814144/JmMzG--i_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/zoi_network"
+      },
+      "details": {
+        "description": "Ambassador program with ranks, verified ID and academy. Rewards for every member you bring who stays.",
+        "announcement_url": "https://x.com/zoi_network/status/2123474833216618516",
+        "apply_url": "https://zoi.network/ambassadors"
+      }
+    },
+    {
+      "id": "vanta",
+      "name": "Vanta",
+      "logo": "https://pbs.twimg.com/profile_images/2033451410491416577/HzAsQudG_400x400.jpg",
+      "status": "active",
+      "category": "Exchange",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/Vanta_exchange"
+      },
+      "details": {
+        "description": "Phase 6 ambassador recruitment Dec 16-23, 2026: 5,000 USDT plus 25,000 Vanta points pool.",
+        "announcement_url": "https://x.com/Vanta_exchange/status/2133397202546639149",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfj2535qA8CO8UDqWMpYe394sT89cea3o7qfeiTI3r5mp3qqw/viewform"
+      }
+    },
+    {
+      "id": "de1",
+      "name": "De1",
+      "logo": "https://pbs.twimg.com/profile_images/2084737179104997376/8x4olcbK_400x400.jpg",
+      "status": "active",
+      "category": "AI",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/De1_ai"
+      },
+      "details": {
+        "description": "Ambassador applications open for community creators.",
+        "announcement_url": "https://x.com/De1_ai/status/2133192924472942791",
+        "apply_url": "https://forms.gle/64hymQaaSAKLpipT8"
+      }
+    },
+    {
+      "id": "sqrtdao",
+      "name": "sqrtDAO",
+      "logo": "https://pbs.twimg.com/profile_images/2066677433386881024/skZzTBoU_400x400.jpg",
+      "status": "active",
+      "category": "DAO",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/sqrtDAO"
+      },
+      "details": {
+        "description": "Ambassador Program Round 1: commission up to 1,000 USDT for introducing token-launch projects. Apply by Dec 31, 2026.",
+        "announcement_url": "https://x.com/sqrtDAO/status/2126399044876673076",
+        "apply_url": "https://forms.gle/ojgxUP19Y8JVDHFb7"
+      }
+    },
+    {
+      "id": "solcard",
+      "name": "SolCard",
+      "logo": "https://pbs.twimg.com/profile_images/2046996901799555072/CSgQiRFV_400x400.jpg",
+      "status": "active",
+      "category": "Payments",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/solcard"
+      },
+      "details": {
+        "description": "Creator program for Solana card ambassadors: earn from deposit fees.",
+        "announcement_url": "https://x.com/solcard/status/2128735597149684099",
+        "apply_url": "https://solcard.cc/creators"
+      }
+    },
+    {
+      "id": "decentrawood",
+      "name": "Decentrawood",
+      "logo": "https://pbs.twimg.com/profile_images/2132421843860733952/VNe1ajzM_400x400.png",
+      "status": "active",
+      "category": "RWA",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/decentrawood"
+      },
+      "details": {
+        "description": "Ambassador program, 30 selected, earn up to $500 per week.",
+        "announcement_url": "https://x.com/decentrawood/status/2116112097809727531",
+        "apply_url": "https://decentrawood.com/ambassador"
+      }
+    },
+    {
+      "id": "alphea",
+      "name": "Alphea",
+      "logo": "https://pbs.twimg.com/profile_images/2084443460551966720/hYhpOQEF_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/alpheanetwork"
+      },
+      "details": {
+        "description": "Ambassador applications open for community builders and creators.",
+        "announcement_url": "https://x.com/alpheanetwork/status/2133520370640572632",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScM_PLZ9A6FglzHTHIST7-Q27Iifze5ynOxeVOv-Yil8hBexA/viewform"
+      }
+    },
+    {
+      "id": "slothcoin",
+      "name": "Slothcoin",
+      "logo": "https://pbs.twimg.com/profile_images/2087828753460154368/XKrea5WB_400x400.jpg",
+      "status": "active",
+      "category": "Memecoin",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/SlothCoinSLOC"
+      },
+      "details": {
+        "description": "Ambassador applications open for community promoters.",
+        "announcement_url": "https://x.com/SlothCoinSLOC/status/2133535056681415024",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdWwL3KEWanvFWpESUHL7fGA1nNxUVCkzeB0ic1psTxTY_buw/viewform"
+      }
+    },
+    {
+      "id": "botanica",
+      "name": "Botanica",
+      "logo": "https://pbs.twimg.com/profile_images/2100542897359564800/AAo-616R_400x400.jpg",
+      "status": "active",
+      "category": "Gaming",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/botanika_sol"
+      },
+      "details": {
+        "description": "Ambassador applications open for Solana gaming community creators.",
+        "announcement_url": "https://x.com/botanika_sol/status/2132824468703596938",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSf37k3-kFkbJN3UVGlqMeRajU7kWGRBpDD8-02RdQkUo9LQuQ/viewform"
+      }
+    },
+    {
+      "id": "quantum-shield",
+      "name": "Quantum Shield",
+      "logo": "https://pbs.twimg.com/profile_images/2126710883669663744/IoiL9FfU_400x400.jpg",
+      "status": "active",
+      "category": "Security",
+      "date_added": "2026-12-19",
+      "socials": {
+        "twitter": "https://twitter.com/quantums_shield"
+      },
+      "details": {
+        "description": "Ambassador program with monthly USDT and USDC rewards.",
+        "announcement_url": "https://x.com/quantums_shield/status/2132032719559541141",
+        "apply_url": "https://quantumsshield.com/ambassadors/"
+      }
+    }
+  ]
 }

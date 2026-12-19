@@ -13,7 +13,7 @@ main,footer{position:relative;z-index:1}
 .head{padding:56px 0 30px}
 .brand{display:flex;align-items:center;gap:18px}
 .brand h1 span{color:var(--mut);font-weight:500}
-h1{font:600 clamp(36px,9vw,76px)/1 "Clash Display",sans-serif;letter-spacing:-.015em}
+h1{font:600 clamp(28px,7.6vw,76px)/1 "Clash Display",sans-serif;letter-spacing:-.015em}
 .sub{color:var(--mut);margin:18px 0 28px;font-size:17px;max-width:62ch}
 .sub #liveCount{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
 .search{display:flex;align-items:center;gap:11px;max-width:560px;height:50px;padding:0 16px;border-radius:6px;
@@ -61,4 +61,4 @@ footer b{color:#cfd3da}
 .close{float:right;background:none;border:0;color:var(--mut);font-size:26px;line-height:1}
 .brand svg{flex:none}
 @media(max-width:820px){.row{grid-template-columns:46px 1fr auto}.cat{display:none}.desc{max-width:none}}
-@media(max-width:560px){.wrap{padding:0 16px}.head{padding:36px 0 24px}.brand{gap:12px}.brand svg{width:44px;height:44px}.row{gap:12px;padding:16px 14px}.name{font-size:17px}.apply{padding:8px 10px}kbd{display:none}.sheet{padding:24px 20px}}
+@media(max-width:560px){.wrap{padding:0 16px}.brand h1{white-space:nowrap}.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin:0 -16px;padding:0 16px 18px}.filters::-webkit-scrollbar{display:none}.filters button{flex:none}.head{padding:36px 0 24px}.brand{gap:12px}.brand svg{width:44px;height:44px}.row{gap:12px;padding:16px 14px}.name{font-size:17px}.apply{padding:8px 10px}kbd{display:none}.sheet{padding:24px 20px}}

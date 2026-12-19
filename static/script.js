@@ -2,14 +2,18 @@
 
 // AmbassadorHub redesign (v13, push-ready).
 // Data arrives from FastAPI/Jinja as window.programsData = { programs: [...] },
-// in programs.json order. Display order is A-Z; the NEW badge goes to the
-// last active entry in source order (the most recently appended listing),
-// so it moves on its own when the next program is added.
+// in programs.json order. Display order is A-Z. The NEW badge shows only
+// for listings whose date_added is within the last 10 days; after that it
+// disappears on its own. Entries without date_added never show NEW.
 const SOURCE = (window.programsData && window.programsData.programs) || [];
 const ACTIVE = SOURCE.filter(
   (p) => !p.status || String(p.status).toLowerCase() === "active"
 );
-const NEWEST_ID = ACTIVE.length ? ACTIVE[ACTIVE.length - 1].id : null;
+const NEW_WINDOW_MS = 10 * 24 * 60 * 60 * 1000;
+const isNew = (p) => {
+  const t = Date.parse(p.date_added || "");
+  return Number.isFinite(t) && Date.now() - t < NEW_WINDOW_MS && Date.now() >= t;
+};
 const P = [...ACTIVE].sort((a, b) =>
   String(a.name).toLowerCase().localeCompare(String(b.name).toLowerCase())
 );
@@ -100,7 +104,7 @@ function render() {
               : ""
           }</div>
 <div style="min-width:0"><button type="button" class="name" data-open="${esc(p.id)}">${esc(p.name)}${
-            p.id === NEWEST_ID ? '<span class="new">NEW</span>' : ""
+            isNew(p) ? '<span class="new">NEW</span>' : ""
           }</button>
 <div class="desc">${esc((p.details && p.details.description) || "")}</div></div>
 <span class="cat">${esc(catsOf(p).join(" · ") || "Web3")}</span>
