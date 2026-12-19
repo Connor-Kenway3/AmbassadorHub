@@ -50,8 +50,9 @@ const catsOf = (p) =>
 
 const CATS = [
   "All",
-  ...new Set(P.flatMap(catsOf)),
-].sort((a, b) => (a === "All" ? -1 : b === "All" ? 1 : a.localeCompare(b)));
+  "New",
+  ...[...new Set(P.flatMap(catsOf))].sort((a, b) => a.localeCompare(b)),
+];
 
 $("liveCount").textContent = P.length;
 $("pills").innerHTML = CATS.map(
@@ -76,7 +77,7 @@ function rows() {
   const q = $("q").value.trim().toLowerCase();
   return P.filter(
     (p) =>
-      (cat === "All" || catsOf(p).includes(cat)) &&
+      (cat === "All" || (cat === "New" ? isNew(p) : catsOf(p).includes(cat))) &&
       (!q ||
         String(p.name).toLowerCase().includes(q) ||
         catsOf(p).some((c) => c.toLowerCase().includes(q)) ||
