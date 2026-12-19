@@ -864,6 +864,21 @@
                 "announcement_url": "https://twitter.com/grey_network_ct/status/2073802660915154979",
                 "apply_url": "https://forms.gle/5FFN3tctLVG8axNA6"
             }
+        },
+        {
+            "id": "coffer-so",
+            "name": "Coffer",
+            "logo": "",
+            "status": "active",
+            "category": "DeFi",
+            "socials": {
+                "twitter": "https://twitter.com/coffer_so"
+            },
+            "details": {
+                "description": "Solana DeFi ambassador program: monthly USDC rewards for LPs who post and explain DeFi.",
+                "announcement_url": "https://x.com/coffer_so/status/2130320367839261072",
+                "apply_url": "https://apply.coffer.so/ambassadors?utm_source=twitter"
+            }
         }
     ]
 }
