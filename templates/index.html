@@ -1,73 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="../static/favicon.png" type="image/x-icon" />
-    <title>AmbassadorHub</title>
-    <link rel="stylesheet" href="../static/styles.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-</head>
-
-<!-- Google tag (gtag.js) -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d15">
+<meta name="description" content="Open Web3 ambassador programs in one place, each checked against the official announcement, with the apply link on every row.">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<title>AmbassadorHub — Web3 ambassador programs</title>
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+<!-- Google tag (gtag.js), carried over from the previous template -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-52KMYWNN87"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-52KMYWNN87');
 </script>
-
+</head>
 <body>
-    <div id="cursor-blob"></div>
-    <div class="container">
-        <div class="header-box">
-            <h1>AmbassadorHub</h1>
-            <p class="subtitle">Aggregated list of active Web3 ambassador opportunities</p>
-        </div>
-        <div class="controls-row">
-            <div id="projectCounter" class="counter-text">0 active opportunities found</div>
-            <div class="search-container">
-                <input type="text" id="searchInput" placeholder="Search project or category..."
-                    oninput="handleSearch(this.value)">
-            </div>
-        </div>
-
-        <div class="programs-list" id="programsList"></div>
+<canvas id="dots" aria-hidden="true"></canvas>
+<main class="wrap" id="programs">
+  <div class="head">
+    <div class="brand">
+      <svg width="58" height="58" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#8fb4ff"/><stop offset=".55" stop-color="#c4a8ff"/><stop offset="1" stop-color="#9fe8cf"/></linearGradient></defs><rect width="64" height="64" rx="10" fill="#0a1120" stroke="#2b3852"/><path d="M32 12 L50 52 H41 L32 30 L23 52 H14 Z" fill="#e8edf7"/><rect x="24" y="40" width="16" height="5" fill="url(#lg)"/></svg>
+      <h1>Ambassador<span>Hub</span></h1>
     </div>
-
-    <!-- Modal -->
-    <div class="modal" id="modal">
-        <div class="modal-content">
-            <div class="modal-header">
-                <button class="modal-close" onclick="closeModal()">&times;</button>
-                <h2 class="modal-title" id="modalTitle"></h2>
-                <span class="program-category" id="modalCategory"></span>
-            </div>
-            <div class="modal-body">
-                <div class="detail-section">
-                    <div class="detail-label">About</div>
-                    <div class="detail-content" id="modalDescription"></div>
-                </div>
-                <div class="button-group">
-                    <a href="#" target="_blank" class="btn btn-secondary" id="announcementBtn">View Announcement</a>
-                    <a href="#" target="_blank" class="btn btn-primary" id="applyBtn">Apply Now</a>
-                </div>
-            </div>
-        </div>
+    <p class="sub">Web3 ambassador programs, checked against the official announcement. <span id="liveCount"></span> active, reviewed weekly, apply link on every row.</p>
+    <label class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5f6c86" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      <input id="q" type="search" name="search" autocomplete="off" placeholder="Search project or category…" aria-label="Search project or category">
+      <kbd>/</kbd>
+    </label>
+  </div>
+  <div class="filters" id="pills"></div>
+  <div class="meta"><span><b id="shown"></b> open now</span><span>Reviewed weekly</span></div>
+  <div class="list" id="list" aria-live="polite"></div>
+  <div class="pager" id="pager"></div>
+</main>
+<footer>
+  <div class="wrap">
+    <span><b>AmbassadorHub</b> · Built by <a href="https://x.com/connor_kenway3" target="_blank" rel="noreferrer">Connor</a></span>
+    <span>Verify links on the official announcement before applying.</span>
+  </div>
+</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mName">
+  <div class="sheet">
+    <button type="button" class="close" id="close" aria-label="Close">×</button>
+    <div id="mAvatar"></div>
+    <h2 id="mName"></h2>
+    <p id="mDesc"></p>
+    <div class="actions">
+      <a class="btn pri" id="mApply" target="_blank" rel="noreferrer">Apply now</a>
+      <a class="btn" id="mAnn" target="_blank" rel="noreferrer">Announcement</a>
+      <a class="btn" id="mX" target="_blank" rel="noreferrer">X profile</a>
     </div>
-    <div id="paginationNav" class="pagination-container"></div>
-
-    <footer class="site-footer">
-    <p>Built with ❤️ by <a href="https://x.com/connor_kenway3" target="_blank">Connor</a> © 2026</p>
-    </footer>
-    <script>
-        window.programsData = { "programs": {{ programs | tojson }} };
-    </script>
-
-    <script src="/static/script.js"></script>
+  </div>
+</div>
+<script>
+  window.programsData = { "programs": {{ programs | tojson }} };
+</script>
+<script src="/static/script.js"></script>
 </body>
-
 </html>
