@@ -120,23 +120,6 @@
       }
     },
     {
-      "id": "gbm_auction",
-      "name": "GBM Auctions",
-      "logo": "https://pbs.twimg.com/profile_images/1930239358818279424/oCVvRIa-.jpg",
-      "status": "active",
-      "category": "NFT",
-      "socials": {
-        "website": "https://web3.gbm.auction/",
-        "twitter": "https://twitter.com/GBMauction",
-        "discord": "https://discord.com/invite/gbmauction"
-      },
-      "details": {
-        "description": "GBM is a win-win auction system where outbid bidders earn rewards; processed $200M+ in volume with $6M+ earned by participants, focused on fair NFT and asset auctions.",
-        "announcement_url": "https://twitter.com/GBMauction/status/2016420504866013343",
-        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLScfSkVy9AquT0BrLT1Cbv2WRAomx_oSyzd4cK2etxK1UMY7Aw/viewform?usp=header"
-      }
-    },
-    {
       "id": "concordium",
       "name": "Concordium",
       "logo": "https://pbs.twimg.com/profile_images/1978442388143054848/o-meSVuS.png",
@@ -847,22 +830,6 @@
         "description": "Torium Network enables mining $TOR directly from your phone with no hardware required. Focus on accessible crypto for everyone and community-driven growth.",
         "announcement_url": "https://twitter.com/ToriumNetwork/status/2075529072948465963",
         "apply_url": "https://ambassador.torium.network/"
-      }
-    },
-    {
-      "id": "grey_network_ct",
-      "name": "Grey Network",
-      "logo": "https://pbs.twimg.com/profile_images/2064496927140442112/9FTPed0l.jpg",
-      "status": "active",
-      "category": "L1",
-      "socials": {
-        "website": "https://minegrey.com/",
-        "twitter": "https://twitter.com/grey_network_ct"
-      },
-      "details": {
-        "description": "Grey Network is building a scalable Layer 1 blockchain for decentralized Web3 infrastructure. Focus on global community, security, and mainnet launch.",
-        "announcement_url": "https://twitter.com/grey_network_ct/status/2073802660915154979",
-        "apply_url": "https://forms.gle/5FFN3tctLVG8axNA6"
       }
     },
     {
