@@ -836,7 +836,7 @@
         {
             "id": "toriumnetwork",
             "name": "Torium Network",
-            "logo": "https://pbs.twimg.com/profile_images/2095083966382682112/P4fNXB8H_400x400.jpg",
+            "logo": "",
             "status": "active",
             "category": "Mobile Mining",
             "socials": {
@@ -868,7 +868,7 @@
         {
             "id": "coffer-so",
             "name": "Coffer",
-            "logo": "",
+            "logo": "https://pbs.twimg.com/profile_images/2095083966382682112/P4fNXB8H_400x400.jpg",
             "status": "active",
             "category": "DeFi",
             "socials": {
