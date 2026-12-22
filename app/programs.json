@@ -1091,7 +1091,7 @@
     {
       "id": "zentra-fi",
       "name": "Zentra Fi",
-      "logo": "",
+      "logo": "https://unavatar.io/x/ZENTRA_Hq",
       "status": "active",
       "category": "DeFi",
       "socials": {
@@ -1107,7 +1107,7 @@
     {
       "id": "auxite",
       "name": "Auxite",
-      "logo": "",
+      "logo": "https://unavatar.io/x/AuxiteGlobal",
       "status": "active",
       "category": "RWA",
       "socials": {
@@ -1123,7 +1123,7 @@
     {
       "id": "guardis",
       "name": "Guardis",
-      "logo": "",
+      "logo": "https://unavatar.io/x/guardis_io",
       "status": "active",
       "category": "Analytics",
       "socials": {
