@@ -1087,6 +1087,54 @@
         "announcement_url": "https://x.com/quantums_shield/status/2132032719559541141",
         "apply_url": "https://quantumsshield.com/ambassadors/"
       }
+    },
+    {
+      "id": "zentra-fi",
+      "name": "Zentra Fi",
+      "logo": "",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "twitter": "https://x.com/ZENTRA_Hq"
+      },
+      "details": {
+        "description": "Decentralized lending and borrowing on Canton Network. Ambassador program for DeFi, Web3, content and community people to represent Zentra and drive adoption.",
+        "announcement_url": "https://x.com/ZENTRA_Hq/status/2133890747845754976",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdsx4OOQAqZgsNSXzsrzMMQIsxkeZ3KxuFP4zVoL0TB9P5M-A/viewform"
+      },
+      "date_added": "2026-12-22"
+    },
+    {
+      "id": "auxite",
+      "name": "Auxite",
+      "logo": "",
+      "status": "active",
+      "category": "RWA",
+      "socials": {
+        "twitter": "https://x.com/AuxiteGlobal"
+      },
+      "details": {
+        "description": "Ambassador program open: share official posts, help the community grow. Top 3 monthly get 0.5 / 0.3 / 0.2 AUXR. Not open to US/UK residents. Apply by 26 Dec 2026.",
+        "announcement_url": "https://x.com/AuxiteGlobal/status/2134384251365708137",
+        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSc3FBfmVS84qD7G_d4_vdulN29sEAUVZMmp5T1UCDd1Bx7QHA/viewform"
+      },
+      "date_added": "2026-12-22"
+    },
+    {
+      "id": "guardis",
+      "name": "Guardis",
+      "logo": "",
+      "status": "active",
+      "category": "Analytics",
+      "socials": {
+        "twitter": "https://x.com/guardis_io"
+      },
+      "details": {
+        "description": "Smart money and on-chain intelligence on Solana. Ambassador program for content creation and daily community support across X, Discord and Telegram.",
+        "announcement_url": "https://x.com/guardis_io/status/2132858585759522897",
+        "apply_url": "https://forms.gle/cFQsveP9UUwNrebC7"
+      },
+      "date_added": "2026-12-22"
     }
   ]
 }
