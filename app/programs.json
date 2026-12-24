@@ -428,7 +428,7 @@
     {
       "id": "shardeum",
       "name": "Shardeum",
-      "logo": "https://pbs.twimg.com/profile_images/1808852486402211840/4B19YQz_.jpg",
+      "logo": "https://pbs.twimg.com/profile_images/2134944278917087232/pvtV3b06_400x400.png",
       "status": "active",
       "category": "L1",
       "socials": {
@@ -1059,7 +1059,7 @@
     {
       "id": "quantum-shield",
       "name": "Quantum Shield",
-      "logo": "https://pbs.twimg.com/profile_images/2126710883669663744/IoiL9FfU_400x400.jpg",
+      "logo": "https://pbs.twimg.com/profile_images/2135754076587802624/Q17Y8gCl_400x400.jpg",
       "status": "active",
       "category": "Security",
       "date_added": "2026-12-19",
@@ -1119,6 +1119,38 @@
         "apply_url": "https://forms.gle/cFQsveP9UUwNrebC7"
       },
       "date_added": "2026-12-22"
+    },
+    {
+      "id": "popdex",
+      "name": "PopDEX",
+      "logo": "https://pbs.twimg.com/profile_images/2052290179260731392/horG2fsI_400x400.jpg",
+      "status": "active",
+      "category": "DeFi",
+      "socials": {
+        "twitter": "https://x.com/popdex_"
+      },
+      "details": {
+        "description": "Perp DEX ambassador program, Epoch 2 live until Jan 24, 2027 with a 10,000 USDT cash prize pool. Earn points for trading, referrals and content.",
+        "announcement_url": "https://x.com/popdex_/status/2135615069761475033",
+        "apply_url": "https://popdex.org/ambassador"
+      },
+      "date_added": "2026-12-24"
+    },
+    {
+      "id": "solana-university",
+      "name": "Solana University",
+      "logo": "https://pbs.twimg.com/profile_images/1503437573917757446/lb7nV4mA_400x400.jpg",
+      "status": "active",
+      "category": "L1",
+      "socials": {
+        "twitter": "https://x.com/solana_devs"
+      },
+      "details": {
+        "description": "Solana University Ambassador Program for undergraduates: bring Solana to your campus, run workshops and build nights, work with Solana Foundation DevRel. Applications close Jan 8, 2027.",
+        "announcement_url": "https://x.com/solana_devs/status/2135831265500606572",
+        "apply_url": "https://solana.com/university"
+      },
+      "date_added": "2026-12-24"
     }
   ]
 }
