@@ -945,22 +945,6 @@
       }
     },
     {
-      "id": "vanta",
-      "name": "Vanta",
-      "logo": "https://pbs.twimg.com/profile_images/2033451410491416577/HzAsQudG_400x400.jpg",
-      "status": "active",
-      "category": "Exchange",
-      "date_added": "2026-12-19",
-      "socials": {
-        "twitter": "https://twitter.com/Vanta_exchange"
-      },
-      "details": {
-        "description": "Phase 6 ambassador recruitment Dec 16-23, 2026: 5,000 USDT plus 25,000 Vanta points pool.",
-        "announcement_url": "https://x.com/Vanta_exchange/status/2133397202546639149",
-        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSfj2535qA8CO8UDqWMpYe394sT89cea3o7qfeiTI3r5mp3qqw/viewform"
-      }
-    },
-    {
       "id": "de1",
       "name": "De1",
       "logo": "https://pbs.twimg.com/profile_images/2084737179104997376/8x4olcbK_400x400.jpg",
