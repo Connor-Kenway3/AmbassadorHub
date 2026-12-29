@@ -698,23 +698,6 @@
       }
     },
     {
-      "id": "bigod",
-      "name": "BIGOD",
-      "logo": "https://pbs.twimg.com/profile_images/1985884660866674688/A9SPxbqJ.jpg",
-      "status": "active",
-      "category": "RWA",
-      "socials": {
-        "website": "https://bingold.to/",
-        "twitter": "https://x.com/BiGODToken",
-        "discord": ""
-      },
-      "details": {
-        "description": "BIGOD is a gold-backed RWA token bringing real-world gold liquidity to blockchain, with focus on secure investment, value preservation, and community growth through tokenized gold.",
-        "announcement_url": "https://x.com/BiGODToken/status/2071423697160966587",
-        "apply_url": "https://ambassador.bingold.to/"
-      }
-    },
-    {
       "id": "erpsachain",
       "name": "ErpsaChain",
       "logo": "https://pbs.twimg.com/profile_images/2071418744774283264/g9-24Z05.jpg",
@@ -746,23 +729,6 @@
         "description": "Taunt Live powered by tauntAI: Turn any moment into a prediction.",
         "announcement_url": "https://collective.tauntlive.com/",
         "apply_url": "https://collective.tauntlive.com/"
-      }
-    },
-    {
-      "id": "jupiter",
-      "name": "Jupiter",
-      "logo": "https://pbs.twimg.com/profile_images/2038983410929246208/jP-6TRGH_400x400.jpg",
-      "status": "active",
-      "category": "DEX Aggregator",
-      "socials": {
-        "website": "https://jup.ag/mobile",
-        "twitter": "https://x.com/@up_mobile",
-        "discord": "https://discord.com/invite/jup"
-      },
-      "details": {
-        "description": "Jupiter is a leading Solana DEX aggregator and perpetuals exchange platform.",
-        "announcement_url": "https://x.com/jup_mobile/status/2074728976707129669",
-        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSetFso8UmYgMXWUGgl3xpYfkUb1mJTXozW7a1ZzT5fxVJNWNA/viewform"
       }
     },
     {
@@ -814,22 +780,6 @@
         "description": "InSoBlokAI is building the trust layer of Web3 with TasteScore™",
         "announcement_url": "https://twitter.com/insoblokai/status/2074149523643850796",
         "apply_url": "https://insoblokai.io/ambassador"
-      }
-    },
-    {
-      "id": "toriumnetwork",
-      "name": "Torium Network",
-      "logo": "",
-      "status": "active",
-      "category": "Mobile Mining",
-      "socials": {
-        "website": "https://torium.network/",
-        "twitter": "https://twitter.com/ToriumNetwork"
-      },
-      "details": {
-        "description": "Torium Network enables mining $TOR directly from your phone with no hardware required. Focus on accessible crypto for everyone and community-driven growth.",
-        "announcement_url": "https://twitter.com/ToriumNetwork/status/2075529072948465963",
-        "apply_url": "https://ambassador.torium.network/"
       }
     },
     {
@@ -1071,22 +1021,6 @@
         "announcement_url": "https://x.com/quantums_shield/status/2132032719559541141",
         "apply_url": "https://quantumsshield.com/ambassadors/"
       }
-    },
-    {
-      "id": "zentra-fi",
-      "name": "Zentra Fi",
-      "logo": "https://unavatar.io/x/ZENTRA_Hq",
-      "status": "active",
-      "category": "DeFi",
-      "socials": {
-        "twitter": "https://x.com/ZENTRA_Hq"
-      },
-      "details": {
-        "description": "Decentralized lending and borrowing on Canton Network. Ambassador program for DeFi, Web3, content and community people to represent Zentra and drive adoption.",
-        "announcement_url": "https://x.com/ZENTRA_Hq/status/2133890747845754976",
-        "apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSdsx4OOQAqZgsNSXzsrzMMQIsxkeZ3KxuFP4zVoL0TB9P5M-A/viewform"
-      },
-      "date_added": "2026-12-22"
     },
     {
       "id": "guardis",
