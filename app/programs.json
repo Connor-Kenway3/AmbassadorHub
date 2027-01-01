@@ -799,22 +799,6 @@
       "date_added": "2026-12-19"
     },
     {
-      "id": "startale",
-      "name": "Startale",
-      "logo": "https://pbs.twimg.com/profile_images/2105653580829179904/yXIjKe9D_400x400.jpg",
-      "status": "active",
-      "category": "L2",
-      "date_added": "2026-12-19",
-      "socials": {
-        "twitter": "https://twitter.com/StartaleApp"
-      },
-      "details": {
-        "description": "Campus Ambassador Program for student creators: $3,000 pool, applications open until Dec 31, 2026 in eligible regions.",
-        "announcement_url": "https://x.com/StartaleApp/status/2132672006399357408",
-        "apply_url": "https://startale.com/en/app/ambassador"
-      }
-    },
-    {
       "id": "vara-network",
       "name": "Vara Network",
       "logo": "https://pbs.twimg.com/profile_images/2130322807204495360/pjdOh5yk_400x400.jpg",
@@ -908,22 +892,6 @@
         "description": "Ambassador applications open for community creators.",
         "announcement_url": "https://x.com/De1_ai/status/2133192924472942791",
         "apply_url": "https://forms.gle/64hymQaaSAKLpipT8"
-      }
-    },
-    {
-      "id": "sqrtdao",
-      "name": "sqrtDAO",
-      "logo": "https://pbs.twimg.com/profile_images/2066677433386881024/skZzTBoU_400x400.jpg",
-      "status": "active",
-      "category": "DAO",
-      "date_added": "2026-12-19",
-      "socials": {
-        "twitter": "https://twitter.com/sqrtDAO"
-      },
-      "details": {
-        "description": "Ambassador Program Round 1: commission up to 1,000 USDT for introducing token-launch projects. Apply by Dec 31, 2026.",
-        "announcement_url": "https://x.com/sqrtDAO/status/2126399044876673076",
-        "apply_url": "https://forms.gle/ojgxUP19Y8JVDHFb7"
       }
     },
     {
